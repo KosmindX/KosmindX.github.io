@@ -43,18 +43,18 @@ const start=()=>{
  const pr=gl.createProgram();gl.attachShader(pr,sh(gl.VERTEX_SHADER,'attribute vec2 a;void main(){gl_Position=vec4(a,0,1);}'));gl.attachShader(pr,sh(gl.FRAGMENT_SHADER,FS));gl.linkProgram(pr);gl.useProgram(pr);
  gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);gl.enableVertexAttribArray(0);gl.bindAttribLocation(pr,0,'a');gl.vertexAttribPointer(gl.getAttribLocation(pr,'a'),2,gl.FLOAT,false,0,0);
  const U=n=>gl.getUniformLocation(pr,n),uR=U('R'),uT=U('T'),uF=U('F'),uB=U('B'),uP=U('P');
- const bench=document.getElementById('bench');let q=1,y=scrollY,last=0,slow=0,fast=0,dirty=true;
+ const end=document.getElementById('contact');let q=1,y=scrollY,last=0,slow=0,fast=0,dirty=true,shown=0;
  const size=()=>{const w=innerWidth,h=innerHeight,s=Math.min(devicePixelRatio||1,1.5,Math.sqrt(1.5e6/(w*h)))*q;cv.width=Math.max(2,w*s|0);cv.height=Math.max(2,h*s|0);gl.viewport(0,0,cv.width,cv.height);dirty=true};
  const ss=(a,b,x)=>{x=Math.min(1,Math.max(0,(x-a)/(b-a)));return x*x*(3-2*x)};
- const draw=t=>{const vh=innerHeight,as=innerWidth/vh,wide=as>1,p=y/vh,b=(y+vh-bench.offsetTop)/vh;
+ const draw=t=>{const vh=innerHeight,as=innerWidth/vh,wide=as>1,p=y/vh,b=(y+vh-end.offsetTop)/vh;
   gl.uniform2f(uR,cv.width,cv.height);gl.uniform1f(uT,still.matches?8:t);gl.uniform1f(uF,p*.16+(still.matches?0:t*.0016));
   const k=ss(0,1.5,p),bs=(wide?Math.min(.7,as*.42):as*.95)*(1-.62*k);
   gl.uniform4f(uB,wide?as*.235+k*as*.12:.03,(wide?.0:-.2)+p*.42,bs,1-ss(1.1,1.9,p));
-  const e=ss(.1,2.4,b);gl.uniform4f(uP,wide?as*.3*(1-e):.1*(1-e),-1.05+e*.12,(wide?.72:.6)+e*.12,ss(0,.35,b));
+  const e=ss(.25,1.05,b);gl.uniform4f(uP,wide?as*.3*(1-e):.1*(1-e),-1.65+e*.72,(wide?.72:.6)+e*.12,ss(0,.35,b));
   gl.drawArrays(gl.TRIANGLES,0,3)};
- const loop=n=>{requestAnimationFrame(loop);if(document.hidden)return;const dt=n-last;if(dt<30)return;last=n;const ty=scrollY,mv=Math.abs(ty-y)>.4;y=still.matches?ty:y+(ty-y)*.16;
-  if(still.matches&&!dirty&&!mv)return;dirty=false;draw(n/1000);
-  if(dt<400){if(dt>58){if(++slow>14&&q>.36){q*=.78;slow=0;size()}}else slow=Math.max(0,slow-1)}};
- size();addEventListener('resize',size);still.addEventListener('change',()=>dirty=true);cv.addEventListener('webglcontextlost',()=>cv.hidden=true);requestAnimationFrame(loop)};
+ const loop=n=>{requestAnimationFrame(loop);if(document.hidden)return;const dt=n-last;if(dt<30)return;last=n;const ty=scrollY,mv=Math.abs(ty-y)>.4;y=still.matches?ty:y+(ty-y)*(1-Math.exp(-dt/170));
+  if(still.matches&&!dirty&&!mv)return;dirty=false;draw(n/1000);if(!shown){shown=1;setTimeout(()=>{gl.readPixels(0,0,1,1,gl.RGBA,gl.UNSIGNED_BYTE,new Uint8Array(4));cv.classList.add('on')},900)}
+  if(dt<400){if(dt>58){if(++slow>14&&q>.36){q*=.78;slow=0;size();draw(n/1000)}}else slow=Math.max(0,slow-1)}};
+ size();addEventListener('resize',()=>{size();draw(last/1000)});still.addEventListener('change',()=>dirty=true);cv.addEventListener('webglcontextlost',()=>cv.hidden=true);requestAnimationFrame(loop)};
 if(gl)try{start()}catch(e){cv.hidden=true;console.warn('Space scene unavailable:',e.message)}else cv.hidden=true;
 }
