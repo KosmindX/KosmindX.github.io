@@ -742,38 +742,6 @@
  ],
  "ideas": [
   {
-   "title_en": "Go, probe or stop?",
-   "title_zh": "走、试，还是停？",
-   "question_en": "A rover stuck in soft sand may never get out. When a small onboard multimodal model is unsure about the ground, can it look again or test the surface with a wheel before it commits?",
-   "question_zh": "火星车陷进软沙，可能就再也出不来。车载的多模态小模型拿不准地面时，能不能先换个角度看，或用车轮轻试一下，再决定走不走？",
-   "parts": [
-    {
-     "label_en": "What exists",
-     "label_zh": "已有工作",
-     "text_en": "[A fine-tuned 4B model](https://arxiv.org/abs/2610.19224) drives a simulated lunar rover to docking. [VLM-GroNav](https://arxiv.org/abs/2409.20445) feeds measured slip to a cloud model on Earth. [TERRA](https://arxiv.org/abs/2610.38657) explores actively to adapt a rover, without a language model.",
-     "text_zh": "[微调后的 4B 模型](https://arxiv.org/abs/2610.19224)已能在模拟器里驾驶月球车完成对接。[VLM-GroNav](https://arxiv.org/abs/2409.20445) 在地球上把实测打滑反馈给云端模型。[TERRA](https://arxiv.org/abs/2610.38657) 用主动探索让火星车适应地面，但没有用语言模型。"
-    },
-    {
-     "label_en": "What looks open",
-     "label_zh": "可能的空白",
-     "text_en": "Combining a small onboard model, active probing and the risk of getting stuck for good. We found no paper that does all three, in a search of arXiv and the web on 24 December 2026.",
-     "text_zh": "把车载小模型、主动试探和\"陷车无法挽回\"的风险放在一起研究。2026 年 12 月 24 日检索 arXiv 和网页，没有找到三者兼有的论文。"
-    },
-    {
-     "label_en": "First experiment",
-     "label_zh": "第一个实验",
-     "text_en": "Ask small open models to spot sand in [AI4Mars](https://zenodo.org/records/15995036) photos and say how sure they are. Are they confidently wrong, and does a closer view fix it? Compare with an ordinary classifier.",
-     "text_zh": "让开源小模型在 [AI4Mars](https://zenodo.org/records/15995036) 照片里识别沙地，并说出把握有多大。它会不会错得很自信？补一张近景能否纠正？再和普通分类器比较。"
-    },
-    {
-     "label_en": "Then in simulation",
-     "label_zh": "再进模拟器",
-     "text_en": "Test wheel probing in [Space Robotics Bench](https://github.com/AndrejOrsula/space_robotics_bench), after checking that its wheel slip in sand is realistic.",
-     "text_zh": "在 [Space Robotics Bench](https://github.com/AndrejOrsula/space_robotics_bench) 里测试车轮试探，但要先确认车轮在沙中的打滑足够真实。"
-    }
-   ]
-  },
-  {
    "title_en": "Would it know it is broken?",
    "title_zh": "模型坏了，自己知道吗？",
    "question_en": "Radiation can flip bits in the memory that holds a model. If a damaged multimodal model still writes fluent answers, can it notice that something is wrong before anyone trusts it?",
@@ -802,6 +770,38 @@
      "label_zh": "必须胜过什么",
      "text_en": "A checksum already shows that stored weights have changed. The self-check is only useful if it can also tell whether the damage matters, or catch errors that a checksum misses.",
      "text_zh": "校验和已经能发现权重被改动。自检只有在能判断损坏是否要紧，或能抓到校验和漏掉的错误时，才有价值。"
+    }
+   ]
+  },
+  {
+   "title_en": "Go, probe or stop?",
+   "title_zh": "走、试，还是停？",
+   "question_en": "A rover stuck in soft sand may never get out. When a small onboard multimodal model is unsure about the ground, can it look again or test the surface with a wheel before it commits?",
+   "question_zh": "火星车陷进软沙，可能就再也出不来。车载的多模态小模型拿不准地面时，能不能先换个角度看，或用车轮轻试一下，再决定走不走？",
+   "parts": [
+    {
+     "label_en": "What exists",
+     "label_zh": "已有工作",
+     "text_en": "[A fine-tuned 4B model](https://arxiv.org/abs/2610.19224) drives a simulated lunar rover to docking. [VLM-GroNav](https://arxiv.org/abs/2409.20445) feeds measured slip to a cloud model on Earth. [TERRA](https://arxiv.org/abs/2610.38657) explores actively to adapt a rover, without a language model.",
+     "text_zh": "[微调后的 4B 模型](https://arxiv.org/abs/2610.19224)已能在模拟器里驾驶月球车完成对接。[VLM-GroNav](https://arxiv.org/abs/2409.20445) 在地球上把实测打滑反馈给云端模型。[TERRA](https://arxiv.org/abs/2610.38657) 用主动探索让火星车适应地面，但没有用语言模型。"
+    },
+    {
+     "label_en": "What looks open",
+     "label_zh": "可能的空白",
+     "text_en": "Combining a small onboard model, active probing and the risk of getting stuck for good. We found no paper that does all three, in a search of arXiv and the web on 24 December 2026.",
+     "text_zh": "把车载小模型、主动试探和\"陷车无法挽回\"的风险放在一起研究。2026 年 12 月 24 日检索 arXiv 和网页，没有找到三者兼有的论文。"
+    },
+    {
+     "label_en": "First experiment",
+     "label_zh": "第一个实验",
+     "text_en": "Ask small open models to spot sand in [AI4Mars](https://zenodo.org/records/15995036) photos and say how sure they are. Are they confidently wrong, and does a closer view fix it? Compare with an ordinary classifier.",
+     "text_zh": "让开源小模型在 [AI4Mars](https://zenodo.org/records/15995036) 照片里识别沙地，并说出把握有多大。它会不会错得很自信？补一张近景能否纠正？再和普通分类器比较。"
+    },
+    {
+     "label_en": "Then in simulation",
+     "label_zh": "再进模拟器",
+     "text_en": "Test wheel probing in [Space Robotics Bench](https://github.com/AndrejOrsula/space_robotics_bench), after checking that its wheel slip in sand is realistic.",
+     "text_zh": "在 [Space Robotics Bench](https://github.com/AndrejOrsula/space_robotics_bench) 里测试车轮试探，但要先确认车轮在沙中的打滑足够真实。"
     }
    ]
   }

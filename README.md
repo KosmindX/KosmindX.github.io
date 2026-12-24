@@ -8,16 +8,7 @@ AI for exploring space.
 
 ## Ideas to try
 
-### 1. Go, probe or stop?
-
-A rover stuck in soft sand may never get out. When a small onboard multimodal model is unsure about the ground, can it look again or test the surface with a wheel before it commits?
-
-- **What exists:** [A fine-tuned 4B model](https://arxiv.org/abs/2610.19224) drives a simulated lunar rover to docking. [VLM-GroNav](https://arxiv.org/abs/2409.20445) feeds measured slip to a cloud model on Earth. [TERRA](https://arxiv.org/abs/2610.38657) explores actively to adapt a rover, without a language model.
-- **What looks open:** Combining a small onboard model, active probing and the risk of getting stuck for good. We found no paper that does all three, in a search of arXiv and the web on 24 December 2026.
-- **First experiment:** Ask small open models to spot sand in [AI4Mars](https://zenodo.org/records/15995036) photos and say how sure they are. Are they confidently wrong, and does a closer view fix it? Compare with an ordinary classifier.
-- **Then in simulation:** Test wheel probing in [Space Robotics Bench](https://github.com/AndrejOrsula/space_robotics_bench), after checking that its wheel slip in sand is realistic.
-
-### 2. Would it know it is broken?
+### 1. Would it know it is broken?
 
 Radiation can flip bits in the memory that holds a model. If a damaged multimodal model still writes fluent answers, can it notice that something is wrong before anyone trusts it?
 
@@ -25,6 +16,15 @@ Radiation can flip bits in the memory that holds a model. If a damaged multimoda
 - **What looks open:** Random damage that builds up in a vision-language model: vision part against language part, how sure the model stays, and a cheap self-check. We found no paper that covers these together, in a search of arXiv and the web on 24 December 2026.
 - **First experiment:** Flip random bits in a small open model and sort its answers into unchanged, clearly broken, and fluent but wrong. Then test whether about 20 images with known answers can reveal the damage. One GPU should be enough to start.
 - **What it must beat:** A checksum already shows that stored weights have changed. The self-check is only useful if it can also tell whether the damage matters, or catch errors that a checksum misses.
+
+### 2. Go, probe or stop?
+
+A rover stuck in soft sand may never get out. When a small onboard multimodal model is unsure about the ground, can it look again or test the surface with a wheel before it commits?
+
+- **What exists:** [A fine-tuned 4B model](https://arxiv.org/abs/2610.19224) drives a simulated lunar rover to docking. [VLM-GroNav](https://arxiv.org/abs/2409.20445) feeds measured slip to a cloud model on Earth. [TERRA](https://arxiv.org/abs/2610.38657) explores actively to adapt a rover, without a language model.
+- **What looks open:** Combining a small onboard model, active probing and the risk of getting stuck for good. We found no paper that does all three, in a search of arXiv and the web on 24 December 2026.
+- **First experiment:** Ask small open models to spot sand in [AI4Mars](https://zenodo.org/records/15995036) photos and say how sure they are. Are they confidently wrong, and does a closer view fix it? Compare with an ordinary classifier.
+- **Then in simulation:** Test wheel probing in [Space Robotics Bench](https://github.com/AndrejOrsula/space_robotics_bench), after checking that its wheel slip in sand is realistic.
 
 ## Kosmind-MM: Multimodal foundation models
 
