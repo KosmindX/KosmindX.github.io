@@ -6,6 +6,17 @@ AI for exploring space.
 
 **Website: https://kosmindx.github.io**
 
+## Ideas to try
+
+### Go, probe or stop?
+
+A rover stuck in soft sand may never get out. When a small onboard multimodal model is unsure about the ground, can it look again or test the surface with a wheel before it commits?
+
+- **What exists:** [A fine-tuned 4B model](https://arxiv.org/abs/2610.19224) drives a simulated lunar rover to docking. [VLM-GroNav](https://arxiv.org/abs/2409.20445) feeds measured slip to a cloud model on Earth. [TERRA](https://arxiv.org/abs/2610.38657) explores actively to adapt a rover, without a language model.
+- **What looks open:** Combining a small onboard model, active probing and the risk of getting stuck for good. We found no paper that does all three, in a search of arXiv and the web on 24 December 2026.
+- **First experiment:** Ask small open models to spot sand in [AI4Mars](https://zenodo.org/records/15995036) photos and say how sure they are. Are they confidently wrong, and does a closer view fix it? Compare with an ordinary classifier.
+- **Then in simulation:** Test wheel probing in [Space Robotics Bench](https://github.com/AndrejOrsula/space_robotics_bench), after checking that its wheel slip in sand is realistic.
+
 ## Kosmind-MM: Multimodal foundation models
 
 | Venue | Paper |
