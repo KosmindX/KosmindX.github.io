@@ -75,7 +75,7 @@ footer{padding:26px max(5vw,18px);background:#04060de0;font-size:15px}
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],root=document.documentElement;let mod='';
 const store={get(){try{return localStorage.lang}catch{return null}},set(v){try{localStorage.lang=v}catch{}}};
 const setLang=l=>{root.dataset.lang=l;root.lang=l==='zh'?'zh-CN':'en';$('#lang').textContent=l==='zh'?'English':'中文';$('#q').placeholder=l==='zh'?'搜索':'Search'};
-setLang(store.get()||(navigator.language.startsWith('zh')?'zh':'en'));
+setLang(store.get()||'en');
 $('#lang').onclick=()=>{const l=root.dataset.lang==='zh'?'en':'zh';store.set(l);setLang(l)};
 const apply=()=>{const q=$('#q').value.trim().toLowerCase(),t=$('#top6').checked;let n=0;
 for(const r of $$('.row')){const ok=(!mod||r.dataset.m===mod)&&(!q||r.textContent.toLowerCase().includes(q))&&(!t||r.dataset.top!=='0');r.hidden=!ok;n+=ok}
