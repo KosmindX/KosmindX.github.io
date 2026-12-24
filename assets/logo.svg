@@ -10,9 +10,9 @@
 <circle cx="256" cy="256" r="246" fill="url(#b)"/><circle cx="256" cy="256" r="244" fill="none" stroke="url(#e)" stroke-width="6"/>
 <g fill="#cfe0ff"><circle cx="96" cy="150" r="3"/><circle cx="138" cy="92" r="2"/><circle cx="236" cy="72" r="3"/><circle cx="292" cy="116" r="2"/><circle cx="70" cy="226" r="2"/><circle cx="430" cy="250" r="2.5"/><circle cx="398" cy="420" r="2"/><circle cx="118" cy="414" r="2.5"/></g>
 <path d="M60 344A214 58 -24 0 1 452 170" fill="none" stroke="#5f86bd" stroke-opacity=".55" stroke-width="5"/>
-<path d="M146 128l25-14v288h-25z" fill="url(#l)"/><path d="M171 114l25 14v274h-25z" fill="url(#k)"/>
-<path d="M254 253 276 231 380 402h-32z" fill="url(#l)"/><path d="M232 275 254 253 348 402h-32z" fill="url(#k)"/>
-<path d="M212 236 392 112 212 264z" fill="url(#l)"/><path d="M212 264 392 112 212 296z" fill="url(#k)"/>
+<path d="M215 112 105 402h30L215 178z" fill="url(#l)"/><path d="M215 178 135 402h30L215 250z" fill="url(#k)"/>
+<path d="M215 112 325 402h-30L215 178z" fill="url(#k)"/><path d="M215 178 295 402h-30L215 250z" fill="url(#l)"/>
+<path d="M367 206 392 192V402H367z" fill="url(#l)"/><path d="M392 192 417 206V402H392z" fill="url(#k)"/>
 <path d="M60 344A214 58 -24 0 0 452 170" fill="none" stroke="url(#o)" stroke-width="10" stroke-linecap="round"/>
 <g clip-path="url(#c)"><circle cx="392" cy="112" r="92" fill="url(#g)"/></g><path d="M392 58q4 50 54 54-50 4-54 54-4-50-54-54 50-4 54-54z" fill="#fff"/>
 </svg>
