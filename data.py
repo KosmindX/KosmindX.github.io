@@ -1,5 +1,5 @@
-"""KosmindX 内容数据。论文：(arXiv, 标题, 会议, 是否六大顶会主会, 英文说明, 中文说明)
-数据集：(名称, 链接, 许可, 英文说明, 中文说明)。会议信息来自作者在 arXiv 上的录用备注。"""
+"""KosmindX content. Papers: (arXiv id, title, venue, 1 if a main-conference paper at a top venue, English note, Chinese note).
+Datasets: (name, url, licence, English note, Chinese note)."""
 H='https://huggingface.co/datasets/';G='https://github.com/';Z='https://zenodo.org/records/'
 MODULES=[
 dict(id='mm',name='Kosmind-MM',en='Multimodal foundation models',zh='多模态大模型',
@@ -100,7 +100,7 @@ dict(id='rover',name='Kosmind-Rover',en='Embodied AI beyond Earth',zh='地外具
 ]
 ARCHIVES=[('NASA PDS Imaging','https://pds-imaging.jpl.nasa.gov/'),('PDS Geosciences','https://pds-geosciences.wustl.edu/'),('Orbital Data Explorer','https://ode.rsl.wustl.edu/'),('USGS Moon craters','https://astrogeology.usgs.gov/search/map/moon_crater_database_v1_robbins'),('USGS Mars craters','https://astrogeology.usgs.gov/search/map/mars_crater_database_robbins'),("China's lunar and planetary data",'https://moon.bao.ac.cn/'),('MAST: Hubble, JWST, TESS','https://archive.stsci.edu/'),('NASA Exoplanet Archive','https://exoplanetarchive.ipac.caltech.edu/'),('SDSS DR19','https://www.sdss.org/dr19/')]
 
-# 模块, 标题, 链接, 来源, 英文说明, 中文说明
+# module, title, url, source, English note, Chinese note
 BLOGS=[('rover',"NASA's Perseverance Rover Completes First AI-Planned Drive on Mars",'https://www.nasa.gov/missions/mars-2020-perseverance/perseverance-rover/nasas-perseverance-rover-completes-first-ai-planned-drive-on-mars','NASA, Jan 2026','Vision-language models chose the waypoints for two real Mars drives. Engineers checked the plans before sending them.','视觉语言模型为两次真实火星行驶规划路径点，工程师核对后才发送。'),
 ('rover',"Claude AI Powers NASA's First AI-Planned Mars Rover Drive",'https://www.anthropic.com/features/claude-on-mars','Anthropic','How Claude wrote the rover commands for those two drives.','介绍 Claude 如何为这两次行驶编写火星车指令。'),
 ('rover',"Astrolab's upcoming rover will run the first LLMs on the moon",'https://www.technologyreview.com/2026/10/20/1147360/astrolab-upcoming-rover-llms-on-the-moon/','MIT Technology Review, Oct 2026','A plan to run language models on a lunar rover. Not yet a result.','计划在月球车上运行大语言模型，目前还不是实测结果。'),

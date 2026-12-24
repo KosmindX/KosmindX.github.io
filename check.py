@@ -1,4 +1,4 @@
-"""python3 check.py：核对论文标题与 arXiv 是否一致，并检查所有数据链接"""
+"""python3 check.py: compare paper titles with arXiv and test every link"""
 import json,re,urllib.request
 import xml.etree.ElementTree as T
 from concurrent.futures import ThreadPoolExecutor

@@ -1,4 +1,4 @@
-"""python3 build.py：由 data.py 和 template.html 生成 index.html、resources.json、README.md"""
+"""python3 build.py: generate index.html, resources.json and README.md from data.py and template.html"""
 import html,json,re
 from data import MODULES,ARCHIVES,BLOGS
 e=html.escape
@@ -20,9 +20,9 @@ S={'NP':len(P),'NTOP':sum(p[3] for _,p in P),
 t=open('template.html').read();t=re.sub(r'\{\{(.*?)\|(.*?)\}\}',lambda m:bi(m[1],m[2]),t,flags=re.S)
 t=re.sub(r'@@(\w+)@@',lambda m:str(S[m[1]]),t);open('index.html','w').write(t)
 json.dump(dict(project='KosmindX',updated='2026-12-24',modules=[dict(id=m['id'],name=m['name'],en=m['en'],zh=m['zh'],planned_benchmark=m['ben'],papers=[dict(arxiv=p[0],title=p[1],venue=p[2],main_conference=bool(p[3]),note_en=p[4],note_zh=p[5]) for p in m['papers']],datasets=[dict(name=d[0],url=d[1],license=d[2],note_en=d[3],note_zh=d[4]) for d in m['data']]) for m in MODULES],blogs=[dict(module=b[0],title=b[1],url=b[2],source=b[3],note_en=b[4],note_zh=b[5]) for b in BLOGS],archives=[dict(name=a,url=u) for a,u in ARCHIVES]),open('resources.json','w'),ensure_ascii=False,indent=1)
-L=['<p align="center"><img src="assets/logo.svg" width="180" alt="KosmindX"></p>','','# KosmindX','','AI for exploring space. 用 AI 探索宇宙。','','**Website: https://kosmindx.github.io**','']
+L=['<p align="center"><img src="assets/logo.svg" width="180" alt="KosmindX"></p>','','# KosmindX','','AI for exploring space.','','**Website: https://kosmindx.github.io**','']
 for m in MODULES:
-  L+=[f"## {m['name']}: {m['en']} | {m['zh']}",'','| Venue | Paper |','|---|---|']+[f"| {p[2]} | [{p[1]}](https://arxiv.org/abs/{p[0]}) |" for p in m['papers']]+['','| Dataset | Licence | Notes |','|---|---|---|']+[f"| [{d[0]}]({d[1]}) | {d[2]} | {d[3]} |" for d in m['data']]+['']
-L+=['## Blogs and news | 博客与报道','']+[f'- [{b[1]}]({b[2]}) ({b[3]}). {b[4]}' for b in BLOGS]+['']
-L+=['## Update the site','','Edit `data.py`, then run `python3 check.py` and `python3 build.py`.','','KosmindX is an independent student project, not affiliated with NASA or any space agency.']
+  L+=[f"## {m['name']}: {m['en']}",'','| Venue | Paper |','|---|---|']+[f"| {p[2]} | [{p[1]}](https://arxiv.org/abs/{p[0]}) |" for p in m['papers']]+['','| Dataset | Licence | Notes |','|---|---|---|']+[f"| [{d[0]}]({d[1]}) | {d[2]} | {d[3]} |" for d in m['data']]+['']
+L+=['## Blogs and news','']+[f'- [{b[1]}]({b[2]}) ({b[3]}). {b[4]}' for b in BLOGS]+['']
+L+=['## Update the site','','Edit `data.py`, then run `python3 check.py` and `python3 build.py`.','','Contact: KosmindX@gmail.com','','KosmindX is an independent project, not affiliated with NASA or any space agency.']
 open('README.md','w').write('\n'.join(L)+'\n');print(S['NP'],S['NTOP'],len(t))
