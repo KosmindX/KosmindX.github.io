@@ -2,11 +2,11 @@
 
 # KosmindX
 
-AI for exploring space. 用 AI 探索宇宙。
+AI for exploring space.
 
 **Website: https://kosmindx.github.io**
 
-## Kosmind-MM: Multimodal foundation models | 多模态大模型
+## Kosmind-MM: Multimodal foundation models
 
 | Venue | Paper |
 |---|---|
@@ -29,7 +29,7 @@ AI for exploring space. 用 AI 探索宇宙。
 | [AstroMMBench](https://huggingface.co/datasets/sjh11/AstroMMBench) | Not stated | Multimodal astronomy questions |
 | [AstroLLaVA Conversations](https://huggingface.co/datasets/UniverseTBD/AstroLLaVA_convos) | CC BY-SA 4.0 | Conversations about astronomical images |
 
-## Kosmind-Agent: Agents for science and missions | 科研与任务智能体
+## Kosmind-Agent: Agents for science and missions
 
 | Venue | Paper |
 |---|---|
@@ -49,7 +49,7 @@ AI for exploring space. 用 AI 探索宇宙。
 | [KSPDG](https://github.com/ARCLab-MIT/kspdg) | See repository | Spacecraft control in Kerbal Space Program |
 | [LLM-IOAA](https://github.com/OSU-NLP-Group/LLM-IOAA) | See repository | Astronomy olympiad problems, 2022 to 2025 |
 
-## Kosmind-Vision: Planetary and deep-space vision | 行星与深空视觉
+## Kosmind-Vision: Planetary and deep-space vision
 
 | Venue | Paper |
 |---|---|
@@ -70,7 +70,7 @@ AI for exploring space. 用 AI 探索宇宙。
 | [Galaxy10 DECaLS](https://zenodo.org/records/10845026) | CC BY 4.0 | 5.5 GB of galaxy types for beginners |
 | [SPEED+](https://zenodo.org/records/5588480) | CC BY 4.0 | 16.9 GB for spacecraft pose estimation |
 
-## Kosmind-Gen: Generative AI and 3D worlds | 生成式 AI 与三维世界
+## Kosmind-Gen: Generative AI and 3D worlds
 
 | Venue | Paper |
 |---|---|
@@ -91,7 +91,7 @@ AI for exploring space. 用 AI 探索宇宙。
 | [SimMars6K](https://zenodo.org/records/7707898) | CC BY 4.0 | 13.6 GB of simulated Mars data |
 | [MOMO pre-training data](https://huggingface.co/datasets/Mirali33/MOMO-pretraining-data) | CC BY 4.0 | HiRISE, CTX and THEMIS orbital images |
 
-## Kosmind-Rover: Embodied AI beyond Earth | 地外具身智能
+## Kosmind-Rover: Embodied AI beyond Earth
 
 | Venue | Paper |
 |---|---|
@@ -116,7 +116,7 @@ AI for exploring space. 用 AI 探索宇宙。
 | [AstroBench](https://github.com/AstroUpLab/AstroBench) | See repository | Orbital capture and manipulation tasks |
 | [Planetary emulation terrain](https://starslab.ca/enav-planetary-dataset/) | See website | Real rover drives on Mars-like ground |
 
-## Blogs and news | 博客与报道
+## Blogs and news
 
 - [NASA's Perseverance Rover Completes First AI-Planned Drive on Mars](https://www.nasa.gov/missions/mars-2020-perseverance/perseverance-rover/nasas-perseverance-rover-completes-first-ai-planned-drive-on-mars) (NASA, Jan 2026). Vision-language models chose the waypoints for two real Mars drives. Engineers checked the plans before sending them.
 - [Claude AI Powers NASA's First AI-Planned Mars Rover Drive](https://www.anthropic.com/features/claude-on-mars) (Anthropic). How Claude wrote the rover commands for those two drives.
@@ -127,4 +127,6 @@ AI for exploring space. 用 AI 探索宇宙。
 
 Edit `data.py`, then run `python3 check.py` and `python3 build.py`.
 
-KosmindX is an independent student project, not affiliated with NASA or any space agency.
+Contact: KosmindX@gmail.com
+
+KosmindX is an independent project, not affiliated with NASA or any space agency.
