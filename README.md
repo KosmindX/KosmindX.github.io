@@ -10,11 +10,12 @@ AI for exploring space.
 
 ### 1. Would it know it is broken?
 
-Radiation can flip bits in the memory that holds a model. If a damaged multimodal model still writes fluent answers, can it notice that something is wrong before anyone trusts it?
+Satellites can take more photos than they can send home. An onboard model could send only its conclusion, such as "no wildfire here". If radiation has damaged that model, can it notice before people on the ground trust a wrong answer?
 
-- **What exists:** [Random bit flips](https://arxiv.org/abs/2610.22520) make text models produce coherent but wrong answers. [Another study](https://arxiv.org/abs/2611.32503) flips chosen bits in the language part of vision-language models. [Google](https://arxiv.org/abs/2511.19468) measured silent errors in a TPU under a proton beam.
+- **Why radiation matters:** Model weights sit in memory, and [flight records](https://arxiv.org/abs/2407.11853) show radiation flipping bits in ordinary satellite memory. In a [NASA proton-beam test](https://ntrs.nasa.gov/citations/20170009004), a small GPU module failed in all 16 runs, though the report could not tell which part was hit. Error-correcting memory repairs single flips, so the target is low-cost satellites without it, and errors it cannot repair.
+- **What exists:** [NAVI-Orbital](https://arxiv.org/abs/2606.18271) has already run a vision-language model on a satellite. [Random bit flips](https://arxiv.org/abs/2610.22520) make text models produce coherent but wrong answers. [Another study](https://arxiv.org/abs/2611.32503) flips chosen bits in the language part of vision-language models.
 - **What looks open:** Random damage that builds up in a vision-language model: vision part against language part, how sure the model stays, and a cheap self-check. We found no paper that covers these together, in a search of arXiv and the web on 24 December 2026.
-- **First experiment:** Flip random bits in a small open model and sort its answers into unchanged, clearly broken, and fluent but wrong. Then test whether about 20 images with known answers can reveal the damage. One GPU should be enough to start.
+- **First experiment:** Flip random bits in a small open model that answers questions about satellite photos. Sort its answers into unchanged, clearly broken, and fluent but wrong. Then test whether about 20 photos with known answers can reveal the damage. This simulates the damage on an ordinary GPU; it is not a radiation test.
 - **What it must beat:** A checksum already shows that stored weights have changed. The self-check is only useful if it can also tell whether the damage matters, or catch errors that a checksum misses.
 
 ### 2. Go, probe or stop?
