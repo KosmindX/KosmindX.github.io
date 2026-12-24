@@ -2,8 +2,8 @@
 <defs><clipPath id="c"><circle cx="256" cy="256" r="246"/></clipPath>
 <radialGradient id="b" cx=".68" cy=".26" r=".95"><stop offset="0" stop-color="#1c3560"/><stop offset=".42" stop-color="#0a1328"/><stop offset="1" stop-color="#03050c"/></radialGradient>
 <linearGradient id="e" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#2a3b5c"/><stop offset=".6" stop-color="#7fa6d8"/><stop offset="1" stop-color="#fff"/></linearGradient>
-<linearGradient id="l" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".5" stop-color="#dbe7f6"/><stop offset="1" stop-color="#9fb4d1"/></linearGradient>
-<linearGradient id="k" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9bdd9"/><stop offset=".55" stop-color="#6b83a8"/><stop offset="1" stop-color="#3c5075"/></linearGradient>
+<linearGradient id="l" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".5" stop-color="#dbe7f6"/><stop offset="1" stop-color="#f1f6fd"/></linearGradient>
+<linearGradient id="k" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9bdd9"/><stop offset=".55" stop-color="#7d97bf"/><stop offset="1" stop-color="#8fa9cf"/></linearGradient>
 <linearGradient id="o" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff7a2f" stop-opacity="0"/><stop offset=".25" stop-color="#ff8a3d"/><stop offset=".6" stop-color="#ffd9a8"/><stop offset="1" stop-color="#fff"/></linearGradient>
 <radialGradient id="g"><stop offset="0" stop-color="#fff"/><stop offset=".18" stop-color="#cfe4ff" stop-opacity=".75"/><stop offset=".5" stop-color="#6aa8ff" stop-opacity=".22"/><stop offset="1" stop-color="#6aa8ff" stop-opacity="0"/></radialGradient>
 </defs>
