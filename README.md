@@ -2,7 +2,7 @@
 
 # KosmindX
 
-Open AI research for exploring space. 用 AI 探索宇宙。
+AI for exploring space. 用 AI 探索宇宙。
 
 **Website: https://kosmindx.github.io**
 

@@ -25,7 +25,7 @@ S={'STARS':''.join(star() for _ in range(170))+'<path d="M1130 70q3 20 23 23-20 
 t=open('template.html').read();t=re.sub(r'\{\{(.*?)\|(.*?)\}\}',lambda m:bi(m[1],m[2]),t,flags=re.S)
 t=re.sub(r'@@(\w+)@@',lambda m:str(S[m[1]]),t);open('index.html','w').write(t)
 json.dump(dict(project='KosmindX',updated='2026-12-24',modules=[dict(id=m['id'],name=m['name'],en=m['en'],zh=m['zh'],planned_benchmark=m['ben'],papers=[dict(arxiv=p[0],title=p[1],venue=p[2],main_conference=bool(p[3]),note_en=p[4],note_zh=p[5]) for p in m['papers']],datasets=[dict(name=d[0],url=d[1],license=d[2],note_en=d[3],note_zh=d[4]) for d in m['data']]) for m in MODULES],archives=[dict(name=a,url=u) for a,u in ARCHIVES]),open('resources.json','w'),ensure_ascii=False,indent=1)
-L=['<p align="center"><img src="assets/logo.svg" width="180" alt="KosmindX"></p>','','# KosmindX','','Open AI research for exploring space. 用 AI 探索宇宙。','','**Website: https://kosmindx.github.io**','']
+L=['<p align="center"><img src="assets/logo.svg" width="180" alt="KosmindX"></p>','','# KosmindX','','AI for exploring space. 用 AI 探索宇宙。','','**Website: https://kosmindx.github.io**','']
 for m in MODULES:
   L+=[f"## {m['name']}: {m['en']} | {m['zh']}",'','| Venue | Paper |','|---|---|']+[f"| {p[2]} | [{p[1]}](https://arxiv.org/abs/{p[0]}) |" for p in m['papers']]+['','| Dataset | Licence | Notes |','|---|---|---|']+[f"| [{d[0]}]({d[1]}) | {d[2]} | {d[3]} |" for d in m['data']]+['']
 L+=['## Update the site','','Edit `data.py`, then run `python3 check.py` and `python3 build.py`.','','KosmindX is an independent student project, not affiliated with NASA or any space agency.']
