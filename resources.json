@@ -450,15 +450,47 @@
    "name": "Kosmind-Rover",
    "en": "Embodied AI beyond Earth",
    "zh": "地外具身智能",
-   "planned_benchmark": "RoverVLA",
+   "planned_benchmark": "RoverPilot",
    "papers": [
     {
-     "arxiv": "2610.19224",
-     "title": "End-to-End Vision-Language-Action Policies for Autonomous Lunar Rover Docking",
+     "arxiv": "2505.08548",
+     "title": "From Seeing to Doing: Bridging Reasoning and Decision for Robotic Manipulation",
+     "venue": "ICLR 2026",
+     "main_conference": true,
+     "note_en": "A multimodal model reasons about space to guide a robot arm.",
+     "note_zh": "多模态模型先做空间推理，再指导机械臂操作。"
+    },
+    {
+     "arxiv": "2612.30655",
+     "title": "AeroDive: Skydive as a Zero-Shot Pilot for Aerial Vision-Language Navigation",
      "venue": "arXiv 2026",
      "main_conference": false,
-     "note_en": "A VLA policy that docks a lunar rover.",
-     "note_zh": "端到端 VLA 月球车对接策略。"
+     "note_en": "OpenAI Skydive pilots a simulated drone with no extra training, 57.89% success.",
+     "note_zh": "OpenAI 的 Skydive 不经额外训练直接驾驶模拟无人机，成功率 57.89%。"
+    },
+    {
+     "arxiv": "2612.30130",
+     "title": "DexSkydive: Real-Time Computer-Use Agents Steer In-Hand Manipulation through a Curve Dynamics Model",
+     "venue": "arXiv 2026",
+     "main_conference": false,
+     "note_en": "Skydive steers a dexterous hand through a purpose-built interface.",
+     "note_zh": "Skydive 通过专门设计的界面操控灵巧手。"
+    },
+    {
+     "arxiv": "2612.28275",
+     "title": "SuperServo: How Can Precise System 0 Empower System 2 for Robotics?",
+     "venue": "arXiv 2026",
+     "main_conference": false,
+     "note_en": "The model plans waypoints and a precise controller carries them out.",
+     "note_zh": "大模型规划路径点，由精确的底层控制器执行。"
+    },
+    {
+     "arxiv": "2610.28259",
+     "title": "Large Multimodal Models for Direct Robot Control: GPT-6 as a Beginning",
+     "venue": "arXiv 2026",
+     "main_conference": false,
+     "note_en": "Tests direct control: 76.0% on RoboTwin 2.0, 11.1% on precise geometry tasks.",
+     "note_zh": "评测大模型直接操控：RoboTwin 2.0 达 76.0%，精密几何任务仅 11.1%。"
     },
     {
      "arxiv": "2610.32596",
@@ -552,6 +584,40 @@
      "note_zh": "真实漫游车在类火星地形的行驶数据"
     }
    ]
+  }
+ ],
+ "blogs": [
+  {
+   "module": "rover",
+   "title": "NASA's Perseverance Rover Completes First AI-Planned Drive on Mars",
+   "url": "https://www.nasa.gov/missions/mars-2020-perseverance/perseverance-rover/nasas-perseverance-rover-completes-first-ai-planned-drive-on-mars",
+   "source": "NASA, Jan 2026",
+   "note_en": "Vision-language models chose the waypoints for two real Mars drives. Engineers checked the plans before sending them.",
+   "note_zh": "视觉语言模型为两次真实火星行驶规划路径点，工程师核对后才发送。"
+  },
+  {
+   "module": "rover",
+   "title": "Claude AI Powers NASA's First AI-Planned Mars Rover Drive",
+   "url": "https://www.anthropic.com/features/claude-on-mars",
+   "source": "Anthropic",
+   "note_en": "How Claude wrote the rover commands for those two drives.",
+   "note_zh": "介绍 Claude 如何为这两次行驶编写火星车指令。"
+  },
+  {
+   "module": "rover",
+   "title": "Astrolab's upcoming rover will run the first LLMs on the moon",
+   "url": "https://www.technologyreview.com/2026/10/20/1147360/astrolab-upcoming-rover-llms-on-the-moon/",
+   "source": "MIT Technology Review, Oct 2026",
+   "note_en": "A plan to run language models on a lunar rover. Not yet a result.",
+   "note_zh": "计划在月球车上运行大语言模型，目前还不是实测结果。"
+  },
+  {
+   "module": "mm",
+   "title": "NASA, IBM Launch AI Foundation Model for Lunar Science",
+   "url": "https://science.nasa.gov/science-research/artificial-intelligence-lunar-foundation-model/",
+   "source": "NASA Science, Sep 2026",
+   "note_en": "An open lunar model trained on about 2 million orbital image tiles.",
+   "note_zh": "开放的月球基础模型，用约 200 万张轨道图像切片训练。"
   }
  ],
  "archives": [

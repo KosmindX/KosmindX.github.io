@@ -95,7 +95,11 @@ AI for exploring space. 用 AI 探索宇宙。
 
 | Venue | Paper |
 |---|---|
-| arXiv 2026 | [End-to-End Vision-Language-Action Policies for Autonomous Lunar Rover Docking](https://arxiv.org/abs/2610.19224) |
+| ICLR 2026 | [From Seeing to Doing: Bridging Reasoning and Decision for Robotic Manipulation](https://arxiv.org/abs/2505.08548) |
+| arXiv 2026 | [AeroDive: Skydive as a Zero-Shot Pilot for Aerial Vision-Language Navigation](https://arxiv.org/abs/2612.30655) |
+| arXiv 2026 | [DexSkydive: Real-Time Computer-Use Agents Steer In-Hand Manipulation through a Curve Dynamics Model](https://arxiv.org/abs/2612.30130) |
+| arXiv 2026 | [SuperServo: How Can Precise System 0 Empower System 2 for Robotics?](https://arxiv.org/abs/2612.28275) |
+| arXiv 2026 | [Large Multimodal Models for Direct Robot Control: GPT-6 as a Beginning](https://arxiv.org/abs/2610.28259) |
 | arXiv 2026 | [OWLS: Open-world Language-conditioned Speed Fields for Zero-Shot Rover Navigation](https://arxiv.org/abs/2610.32596) |
 | arXiv 2026 | [AstroBench: Benchmarking Free-Floating Capture and Space Robotic Manipulation](https://arxiv.org/abs/2610.31064) |
 | arXiv 2026 | [MARE: Shadow-Aware Simulation and Ground Truth for Lunar Rover Perception Under Low Sun](https://arxiv.org/abs/2610.28465) |
@@ -111,6 +115,13 @@ AI for exploring space. 用 AI 探索宇宙。
 | [RLRoverLab](https://github.com/abmoRobotics/RLRoverLab) | See repository | Rover reinforcement learning in Isaac Sim |
 | [AstroBench](https://github.com/AstroUpLab/AstroBench) | See repository | Orbital capture and manipulation tasks |
 | [Planetary emulation terrain](https://starslab.ca/enav-planetary-dataset/) | See website | Real rover drives on Mars-like ground |
+
+## Blogs and news | 博客与报道
+
+- [NASA's Perseverance Rover Completes First AI-Planned Drive on Mars](https://www.nasa.gov/missions/mars-2020-perseverance/perseverance-rover/nasas-perseverance-rover-completes-first-ai-planned-drive-on-mars) (NASA, Jan 2026). Vision-language models chose the waypoints for two real Mars drives. Engineers checked the plans before sending them.
+- [Claude AI Powers NASA's First AI-Planned Mars Rover Drive](https://www.anthropic.com/features/claude-on-mars) (Anthropic). How Claude wrote the rover commands for those two drives.
+- [Astrolab's upcoming rover will run the first LLMs on the moon](https://www.technologyreview.com/2026/10/20/1147360/astrolab-upcoming-rover-llms-on-the-moon/) (MIT Technology Review, Oct 2026). A plan to run language models on a lunar rover. Not yet a result.
+- [NASA, IBM Launch AI Foundation Model for Lunar Science](https://science.nasa.gov/science-research/artificial-intelligence-lunar-foundation-model/) (NASA Science, Sep 2026). An open lunar model trained on about 2 million orbital image tiles.
 
 ## Update the site
 

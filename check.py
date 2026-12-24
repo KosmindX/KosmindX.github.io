@@ -2,7 +2,7 @@
 import json,re,urllib.request
 import xml.etree.ElementTree as T
 from concurrent.futures import ThreadPoolExecutor
-from data import MODULES,ARCHIVES
+from data import MODULES,ARCHIVES,BLOGS
 def get(u): return urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'dataset-check/1.0'}),timeout=25)
 def link(u):
   a=re.sub(r'zenodo.org/records/(\d+)',r'zenodo.org/api/records/\1',u).replace('zenodo.org/communities/mars-bench/records','zenodo.org/api/communities/mars-bench')
@@ -18,7 +18,7 @@ def titles():
     if not(good and v): print('CHECK',i,e.find('a:title',N).text,'|',c)
   print('papers',ok,'/',len(P))
 if __name__=='__main__':
-  us=[d[1] for m in MODULES for d in m['data']]+[a[1] for a in ARCHIVES]
+  us=[d[1] for m in MODULES for d in m['data']]+[a[1] for a in ARCHIVES]+[b[2] for b in BLOGS]
   with ThreadPoolExecutor(9) as p:
     t=p.submit(titles);R=list(p.map(link,us));t.result()
   print('links',sum(s==200 for _,s in R),'/',len(R),[r for r in R if r[1]!=200])

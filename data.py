@@ -76,11 +76,15 @@ dict(id='gen',name='Kosmind-Gen',en='Generative AI and 3D worlds',zh='生成式 
  ('SimMars6K',Z+'7707898','CC BY 4.0','13.6 GB of simulated Mars data','13.6 GB，火星仿真数据'),
  ('MOMO pre-training data',H+'Mirali33/MOMO-pretraining-data','CC BY 4.0','HiRISE, CTX and THEMIS orbital images','HiRISE、CTX、THEMIS 轨道影像')]),
 dict(id='rover',name='Kosmind-Rover',en='Embodied AI beyond Earth',zh='地外具身智能',
- ien='Lunar rovers, Mars rovers and orbital robots that see, move, grasp and follow language.',
- izh='会看、会走、会抓取、能听懂指令的月球车、火星车和在轨机器人。',
- ben='RoverVLA',bden='Follow a science instruction and be scored on success, safety and energy.',bdzh='听懂科考指令，按成功率、安全性和能耗评分。',
+ ien='Multimodal models that see the scene and directly drive rovers, drones and robot arms.',
+ izh='多模态大模型看懂现场，直接操控漫游车、无人机和机械臂。',
+ ben='RoverPilot',bden='A general multimodal model drives a simulated rover from a science instruction. Scored on success, safety, latency and energy.',bdzh='通用多模态大模型听懂科考指令，直接驾驶模拟漫游车。按成功率、安全性、延迟和能耗评分。',
  papers=[
- ('2610.19224','End-to-End Vision-Language-Action Policies for Autonomous Lunar Rover Docking','arXiv 2026',0,'A VLA policy that docks a lunar rover.','端到端 VLA 月球车对接策略。'),
+ ('2505.08548','From Seeing to Doing: Bridging Reasoning and Decision for Robotic Manipulation','ICLR 2026',1,'A multimodal model reasons about space to guide a robot arm.','多模态模型先做空间推理，再指导机械臂操作。'),
+ ('2612.30655','AeroDive: Skydive as a Zero-Shot Pilot for Aerial Vision-Language Navigation','arXiv 2026',0,'OpenAI Skydive pilots a simulated drone with no extra training, 57.89% success.','OpenAI 的 Skydive 不经额外训练直接驾驶模拟无人机，成功率 57.89%。'),
+ ('2612.30130','DexSkydive: Real-Time Computer-Use Agents Steer In-Hand Manipulation through a Curve Dynamics Model','arXiv 2026',0,'Skydive steers a dexterous hand through a purpose-built interface.','Skydive 通过专门设计的界面操控灵巧手。'),
+ ('2612.28275','SuperServo: How Can Precise System 0 Empower System 2 for Robotics?','arXiv 2026',0,'The model plans waypoints and a precise controller carries them out.','大模型规划路径点，由精确的底层控制器执行。'),
+ ('2610.28259','Large Multimodal Models for Direct Robot Control: GPT-6 as a Beginning','arXiv 2026',0,'Tests direct control: 76.0% on RoboTwin 2.0, 11.1% on precise geometry tasks.','评测大模型直接操控：RoboTwin 2.0 达 76.0%，精密几何任务仅 11.1%。'),
  ('2610.32596','OWLS: Open-world Language-conditioned Speed Fields for Zero-Shot Rover Navigation','arXiv 2026',0,'Steers rover speed with open-world language.','用自然语言控制漫游车零样本导航。'),
  ('2610.31064','AstroBench: Benchmarking Free-Floating Capture and Space Robotic Manipulation','arXiv 2026',0,'Catching free-floating objects in orbit.','在轨自由漂浮目标抓捕评测。'),
  ('2610.28465','MARE: Shadow-Aware Simulation and Ground Truth for Lunar Rover Perception Under Low Sun','arXiv 2026',0,'Simulates harsh low-Sun shadows on the Moon.','模拟月面低太阳角下的强阴影。'),
@@ -95,3 +99,9 @@ dict(id='rover',name='Kosmind-Rover',en='Embodied AI beyond Earth',zh='地外具
  ('Planetary emulation terrain','https://starslab.ca/enav-planetary-dataset/','See website','Real rover drives on Mars-like ground','真实漫游车在类火星地形的行驶数据')]),
 ]
 ARCHIVES=[('NASA PDS Imaging','https://pds-imaging.jpl.nasa.gov/'),('PDS Geosciences','https://pds-geosciences.wustl.edu/'),('Orbital Data Explorer','https://ode.rsl.wustl.edu/'),('USGS Moon craters','https://astrogeology.usgs.gov/search/map/moon_crater_database_v1_robbins'),('USGS Mars craters','https://astrogeology.usgs.gov/search/map/mars_crater_database_robbins'),("China's lunar and planetary data",'https://moon.bao.ac.cn/'),('MAST: Hubble, JWST, TESS','https://archive.stsci.edu/'),('NASA Exoplanet Archive','https://exoplanetarchive.ipac.caltech.edu/'),('SDSS DR19','https://www.sdss.org/dr19/')]
+
+# 模块, 标题, 链接, 来源, 英文说明, 中文说明
+BLOGS=[('rover',"NASA's Perseverance Rover Completes First AI-Planned Drive on Mars",'https://www.nasa.gov/missions/mars-2020-perseverance/perseverance-rover/nasas-perseverance-rover-completes-first-ai-planned-drive-on-mars','NASA, Jan 2026','Vision-language models chose the waypoints for two real Mars drives. Engineers checked the plans before sending them.','视觉语言模型为两次真实火星行驶规划路径点，工程师核对后才发送。'),
+('rover',"Claude AI Powers NASA's First AI-Planned Mars Rover Drive",'https://www.anthropic.com/features/claude-on-mars','Anthropic','How Claude wrote the rover commands for those two drives.','介绍 Claude 如何为这两次行驶编写火星车指令。'),
+('rover',"Astrolab's upcoming rover will run the first LLMs on the moon",'https://www.technologyreview.com/2026/10/20/1147360/astrolab-upcoming-rover-llms-on-the-moon/','MIT Technology Review, Oct 2026','A plan to run language models on a lunar rover. Not yet a result.','计划在月球车上运行大语言模型，目前还不是实测结果。'),
+('mm','NASA, IBM Launch AI Foundation Model for Lunar Science','https://science.nasa.gov/science-research/artificial-intelligence-lunar-foundation-model/','NASA Science, Sep 2026','An open lunar model trained on about 2 million orbital image tiles.','开放的月球基础模型，用约 200 万张轨道图像切片训练。')]

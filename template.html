@@ -65,7 +65,7 @@ footer{padding:26px max(5vw,18px);background:#04060de0;font-size:15px}
 <p class="lead">{{@@NTOP@@ of the @@NP@@ papers are from CVPR, ICCV, ECCV, NeurIPS, ICML or ICLR. Venues follow the authors' arXiv notes, checked on 24 December 2026. Read each dataset's licence before use.|@@NP@@ 篇论文中有 @@NTOP@@ 篇来自 CVPR、ICCV、ECCV、NeurIPS、ICML 或 ICLR。会议信息以作者在 arXiv 上的备注为准，核对日期为 2026 年 12 月 24 日。使用数据集前请查看许可。}}</p>
 <div class="tools" id="chips"><button class="chip" type="button" data-m="" aria-pressed="true">{{All|全部}}</button>@@CHIPS@@</div>
 <div class="tools" style="margin-top:0"><input id="q" type="search" placeholder="Search" aria-label="Search papers and datasets"><label class="tick"><input type="checkbox" id="top6">{{Main conference papers only|只看顶会主会论文}}</label></div>
-<h3>{{Papers|论文}}</h3><div id="papers">@@PAPERS@@</div><h3>{{Datasets and simulators|数据集与模拟器}}</h3><div id="data">@@DATA@@</div><p id="none" hidden>{{Nothing matches. Try another word or choose All.|没有匹配的内容，换个关键词或选择"全部"。}}</p></div></section>
+<h3>{{Papers|论文}}</h3><div id="papers">@@PAPERS@@</div><h3>{{Blogs and news|博客与报道}}</h3><div id="blogs">@@BLOGS@@</div><h3>{{Datasets and simulators|数据集与模拟器}}</h3><div id="data">@@DATA@@</div><p id="none" hidden>{{Nothing matches. Try another word or choose All.|没有匹配的内容，换个关键词或选择"全部"。}}</p></div></section>
 <section class="band" id="bench"><div class="in"><h2>KosmindX-Bench</h2><p class="lead">{{Five planned benchmarks with one shared evaluation kit. We start with the two that need only public Moon and Mars data.|计划中的五项评测，共用一套评测代码。先做只需要月球和火星公开数据的两项。}}</p><div class="bs">@@BENCH@@</div></div></section>
 <section class="band" id="arch"><div class="in"><h2>{{Go to the source|官方原始数据}}</h2><div class="ar">@@ARCH@@</div></div></section>
 <section class="band" id="team"><div class="in two"><div><h2>{{Built by students, open to everyone|学生发起，向所有人开放}}</h2><p>{{KosmindX was started by <a href="https://clguo.github.io">clguo</a> with students from HKU, DTU and KU. Suggest a paper, share a dataset or help build a benchmark.|KosmindX 由 <a href="https://clguo.github.io">clguo</a> 发起，HKU、DTU、KU 等学校的学生共同参与。欢迎推荐论文、分享数据集，或一起做评测。}}</p><a class="btn" href="https://github.com/KosmindX">{{Join on GitHub|在 GitHub 加入我们}}</a></div><img src="assets/logo.svg?v=2" alt="KosmindX logo"></div></section>
@@ -79,7 +79,7 @@ setLang(store.get()||(navigator.language.startsWith('zh')?'zh':'en'));
 $('#lang').onclick=()=>{const l=root.dataset.lang==='zh'?'en':'zh';store.set(l);setLang(l)};
 const apply=()=>{const q=$('#q').value.trim().toLowerCase(),t=$('#top6').checked;let n=0;
 for(const r of $$('.row')){const ok=(!mod||r.dataset.m===mod)&&(!q||r.textContent.toLowerCase().includes(q))&&(!t||r.dataset.top!=='0');r.hidden=!ok;n+=ok}
-for(const id of ['papers','data'])$('#'+id).previousElementSibling.hidden=!$('#'+id).querySelector('.row:not([hidden])');
+for(const id of ['papers','blogs','data'])$('#'+id).previousElementSibling.hidden=!$('#'+id).querySelector('.row:not([hidden])');
 $('#none').hidden=n>0;for(const c of $$('.chip'))c.setAttribute('aria-pressed',c.dataset.m===mod)};
 $('#chips').onclick=e=>{const b=e.target.closest('.chip');if(b){mod=b.dataset.m;apply()}};
 $('#q').oninput=apply;$('#top6').onchange=apply;
