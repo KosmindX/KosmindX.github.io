@@ -5,7 +5,6 @@ MODULES=[
 dict(id='mm',name='Kosmind-MM',en='Multimodal foundation models',zh='多模态大模型',
  ien='One model that reads images, spectra, light curves, radar, terrain and text together.',
  izh='让一个模型同时读懂图像、光谱、光变曲线、雷达、地形和文字。',
- ben='PlanetVQA',bden='One expert-checked question set covering both the Moon and Mars.',bdzh='同一套人工核验的题目，同时覆盖月球和火星。',
  papers=[
  ('2604.24589','A systematic evaluation of vision-language models for observational astronomical reasoning tasks','NeurIPS 2026',1,'AstroVLBench: 4,100+ expert-verified questions on real observations.','AstroVLBench：4100 多道专家核验的真实观测推理题。'),
  ('2607.03644','Moonstone: A Multimodal Foundation Model and Benchmark for Lunar Remote Sensing','ECCV 2026',1,'A lunar foundation model with six downstream tasks.','月球多模态基础模型，附 6 项下游任务。'),
@@ -25,7 +24,6 @@ dict(id='mm',name='Kosmind-MM',en='Multimodal foundation models',zh='多模态�
 dict(id='agent',name='Kosmind-Agent',en='Agents for science and missions',zh='科研与任务智能体',
  ien='Agents that analyse data, reproduce papers, plan missions and operate spacecraft.',
  izh='能分析数据、复现论文、规划任务、操控航天器的智能体。',
- ben='MissionAgent',bden='Plan a mission, handle a fault and justify each decision with evidence.',bdzh='规划任务、处理故障，并为每个决定给出依据。',
  papers=[
  ('2505.19897','ScienceBoard: Evaluating Multimodal Autonomous Agents in Realistic Scientific Workflows','ICLR 2026',1,'Multimodal agents operating real scientific software.','评测多模态智能体操作真实科研软件。'),
  ('2504.04160','OrbitZoo: Real Orbital Systems Challenges for Reinforcement Learning','NeurIPS 2025',1,'Collision avoidance and station-keeping in orbit.','在轨避碰、轨道保持等多智能体环境。'),
@@ -42,7 +40,6 @@ dict(id='agent',name='Kosmind-Agent',en='Agents for science and missions',zh='�
 dict(id='vision',name='Kosmind-Vision',en='Planetary and deep-space vision',zh='行星与深空视觉',
  ien='Craters, terrain, galaxies, solar flares and spacecraft, seen by one vision toolbox.',
  izh='陨石坑、地形、星系、太阳耀斑和航天器的视觉理解。',
- ben='CrossPlanet',bden='Train on the Moon, test on Mars, and measure what transfers.',bdzh='在月球上训练，在火星上测试，衡量跨星球泛化。',
  papers=[
  ('2604.02719','MOMO: Mars Orbital Model Foundation Model for Mars Orbital Applications','CVPR 2026',1,'Merges three Mars orbital sensors into one model.','融合三种火星轨道传感器的基础模型。'),
  ('2608.29145','STARLINC: Satellite Trail Artifact Removal using Inter-Frame Correlation','ECCV 2026',1,'Removes satellite trails from sky images.','去除天文图像里的卫星划痕。'),
@@ -60,7 +57,6 @@ dict(id='vision',name='Kosmind-Vision',en='Planetary and deep-space vision',zh='
 dict(id='gen',name='Kosmind-Gen',en='Generative AI and 3D worlds',zh='生成式 AI 与三维世界',
  ien='Rebuild lunar terrain, sharpen telescope images and map what cannot be seen directly.',
  izh='重建月面地形、增强望远镜图像，并还原无法直接看到的宇宙。',
- ben='TerraGen',bden='Score generated terrain on slope and crater statistics as well as looks.',bdzh='除了画质，还检查生成地形的坡度与陨石坑统计。',
  papers=[
  ('2606.00803','Generative Diffusion Priors for 3D Mapping of the Dark Universe','CVPR 2026 Highlight',1,'Maps dark matter in 3D with diffusion priors.','用扩散先验重建暗物质三维分布。'),
  ('2602.08029','Dynamic Black-hole Emission Tomography with Physics-informed Neural Fields','CVPR 2026',1,'Recovers moving gas around a black hole in 3D.','重建黑洞周围气体的三维动态。'),
@@ -78,7 +74,6 @@ dict(id='gen',name='Kosmind-Gen',en='Generative AI and 3D worlds',zh='生成式 
 dict(id='rover',name='Kosmind-Rover',en='Embodied AI beyond Earth',zh='地外具身智能',
  ien='Multimodal models that see the scene and directly drive rovers, drones and robot arms.',
  izh='多模态大模型看懂现场，直接操控漫游车、无人机和机械臂。',
- ben='RoverPilot',bden='A general multimodal model drives a simulated rover from a science instruction. Scored on success, safety, latency and energy.',bdzh='通用多模态大模型听懂科考指令，直接驾驶模拟漫游车。按成功率、安全性、延迟和能耗评分。',
  papers=[
  ('2505.08548','From Seeing to Doing: Bridging Reasoning and Decision for Robotic Manipulation','ICLR 2026',1,'A multimodal model reasons about space to guide a robot arm.','多模态模型先做空间推理，再指导机械臂操作。'),
  ('2612.30655','AeroDive: Skydive as a Zero-Shot Pilot for Aerial Vision-Language Navigation','arXiv 2026',0,'OpenAI Skydive pilots a simulated drone with no extra training, 57.89% success.','OpenAI 的 Skydive 不经额外训练直接驾驶模拟无人机，成功率 57.89%。'),

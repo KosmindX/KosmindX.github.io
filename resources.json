@@ -7,7 +7,6 @@
    "name": "Kosmind-MM",
    "en": "Multimodal foundation models",
    "zh": "多模态大模型",
-   "planned_benchmark": "PlanetVQA",
    "papers": [
     {
      "arxiv": "2604.24589",
@@ -131,7 +130,6 @@
    "name": "Kosmind-Agent",
    "en": "Agents for science and missions",
    "zh": "科研与任务智能体",
-   "planned_benchmark": "MissionAgent",
    "papers": [
     {
      "arxiv": "2505.19897",
@@ -233,7 +231,6 @@
    "name": "Kosmind-Vision",
    "en": "Planetary and deep-space vision",
    "zh": "行星与深空视觉",
-   "planned_benchmark": "CrossPlanet",
    "papers": [
     {
      "arxiv": "2604.02719",
@@ -341,7 +338,6 @@
    "name": "Kosmind-Gen",
    "en": "Generative AI and 3D worlds",
    "zh": "生成式 AI 与三维世界",
-   "planned_benchmark": "TerraGen",
    "papers": [
     {
      "arxiv": "2606.00803",
@@ -450,7 +446,6 @@
    "name": "Kosmind-Rover",
    "en": "Embodied AI beyond Earth",
    "zh": "地外具身智能",
-   "planned_benchmark": "RoverPilot",
    "papers": [
     {
      "arxiv": "2505.08548",
