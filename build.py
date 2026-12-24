@@ -17,14 +17,14 @@ S={'NP':len(P),'NTOP':sum(p[3] for _,p in P),
 'PAPERS':''.join(f'<div class="row" data-m="{m["id"]}" data-top="{p[3]}"><span class="v{" top" if p[3] else ""}">{p[2]}</span><div><a href="https://arxiv.org/abs/{p[0]}">{e(p[1])}</a><p>{bi(e(p[4]),e(p[5]))}</p></div><span class="m">{m["name"]}</span></div>' for m,p in P),
 'DATA':''.join(f'<div class="row" data-m="{m["id"]}"><span>{e(d[2])}</span><div><a href="{e(d[1])}">{e(d[0])}</a><p>{bi(e(d[3]),e(d[4]))}</p></div><span class="m">{m["name"]}</span></div>' for m in MODULES for d in m['data']),
 'BLOGS':''.join(f'<div class="row" data-m="{b[0]}" data-top="0"><span>{e(b[3])}</span><div><a href="{e(b[2])}">{e(b[1])}</a><p>{bi(e(b[4]),e(b[5]))}</p></div><span class="m">{next(m["name"] for m in MODULES if m["id"]==b[0])}</span></div>' for b in BLOGS),
-'IDEAS':''.join(f'<article class="idea"><div><h3>{bi(e(i["en"]),e(i["zh"]))}</h3><p>{bi(e(i["qen"]),e(i["qzh"]))}</p></div><dl>'+''.join(f'<div><dt>{bi(e(a),e(z))}</dt><dd>{bi(ln(x),ln(y))}</dd></div>' for a,z,x,y in i['parts'])+'</dl></article>' for i in IDEAS),
+'IDEAS':''.join(f'<article class="idea"><div><small>{bi(f"Idea {n}",f"想法 {n}")}</small><h3>{bi(e(i["en"]),e(i["zh"]))}</h3><p>{bi(e(i["qen"]),e(i["qzh"]))}</p></div><dl>'+''.join(f'<div><dt>{bi(e(a),e(z))}</dt><dd>{bi(ln(x),ln(y))}</dd></div>' for a,z,x,y in i['parts'])+'</dl></article>' for n,i in enumerate(IDEAS,1)),
 'ARCH':''.join(f'<a href="{u}">{e(n)}</a>' for n,u in ARCHIVES)}
 t=open('template.html').read();t=re.sub(r'\{\{(.*?)\|(.*?)\}\}',lambda m:bi(m[1],m[2]),t,flags=re.S)
 t=re.sub(r'@@(\w+)@@',lambda m:str(S[m[1]]),t);open('index.html','w').write(t)
 json.dump(dict(project='KosmindX',updated='2026-12-24',modules=[dict(id=m['id'],name=m['name'],en=m['en'],zh=m['zh'],papers=[dict(arxiv=p[0],title=p[1],venue=p[2],main_conference=bool(p[3]),note_en=p[4],note_zh=p[5]) for p in m['papers']],datasets=[dict(name=d[0],url=d[1],license=d[2],note_en=d[3],note_zh=d[4]) for d in m['data']]) for m in MODULES],blogs=[dict(module=b[0],title=b[1],url=b[2],source=b[3],note_en=b[4],note_zh=b[5]) for b in BLOGS],ideas=[dict(title_en=i['en'],title_zh=i['zh'],question_en=i['qen'],question_zh=i['qzh'],parts=[dict(label_en=a,label_zh=z,text_en=x,text_zh=y) for a,z,x,y in i['parts']]) for i in IDEAS],archives=[dict(name=a,url=u) for a,u in ARCHIVES]),open('resources.json','w'),ensure_ascii=False,indent=1)
 L=['<p align="center"><img src="assets/logo.svg" width="180" alt="KosmindX"></p>','','# KosmindX','','AI for exploring space.','','**Website: https://kosmindx.github.io**','']
 L+=['## Ideas to try','']
-for i in IDEAS: L+=[f"### {i['en']}",'',i['qen'],'']+[f'- **{a}:** {x}' for a,_,x,_ in i['parts']]+['']
+for n,i in enumerate(IDEAS,1): L+=[f"### {n}. {i['en']}",'',i['qen'],'']+[f'- **{a}:** {x}' for a,_,x,_ in i['parts']]+['']
 for m in MODULES:
   L+=[f"## {m['name']}: {m['en']}",'','| Venue | Paper |','|---|---|']+[f"| {p[2]} | [{p[1]}](https://arxiv.org/abs/{p[0]}) |" for p in m['papers']]+['',f"| {'Tool' if 'unit' in m else 'Dataset'} | Licence | Notes |",'|---|---|---|']+[f"| [{d[0]}]({d[1]}) | {d[2]} | {d[3]} |" for d in m['data']]+['']
 L+=['## Blogs and news','']+[f'- [{b[1]}]({b[2]}) ({b[3]}). {b[4]}' for b in BLOGS]+['']
