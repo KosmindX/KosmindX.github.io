@@ -1,0 +1,595 @@
+{
+ "project": "KosmindX",
+ "updated": "2026-12-24",
+ "modules": [
+  {
+   "id": "mm",
+   "name": "Kosmind-MM",
+   "en": "Multimodal foundation models",
+   "zh": "多模态大模型",
+   "planned_benchmark": "PlanetVQA",
+   "papers": [
+    {
+     "arxiv": "2604.24589",
+     "title": "A systematic evaluation of vision-language models for observational astronomical reasoning tasks",
+     "venue": "NeurIPS 2026",
+     "main_conference": true,
+     "note_en": "AstroVLBench: 4,100+ expert-verified questions on real observations.",
+     "note_zh": "AstroVLBench：4100 多道专家核验的真实观测推理题。"
+    },
+    {
+     "arxiv": "2607.03644",
+     "title": "Moonstone: A Multimodal Foundation Model and Benchmark for Lunar Remote Sensing",
+     "venue": "ECCV 2026",
+     "main_conference": true,
+     "note_en": "A lunar foundation model with six downstream tasks.",
+     "note_zh": "月球多模态基础模型，附 6 项下游任务。"
+    },
+    {
+     "arxiv": "2611.04139",
+     "title": "COSMIO: A Benchmark for Cross-Survey Modality Imputation",
+     "venue": "NeurIPS 2026",
+     "main_conference": true,
+     "note_en": "Predicts the modalities a sky survey never observed.",
+     "note_zh": "补全巡天中没有观测到的模态。"
+    },
+    {
+     "arxiv": "2612.19091",
+     "title": "Surya 2.0: Beyond 3 Million Tokens - A Multimodal Foundation Model for Full Resolution Heliophysics",
+     "venue": "NeurIPS 2026",
+     "main_conference": true,
+     "note_en": "Full-resolution foundation model of the Sun.",
+     "note_zh": "全分辨率太阳物理基础模型。"
+    },
+    {
+     "arxiv": "2503.18578",
+     "title": "Galaxy Walker: Geometry-aware VLMs For Galaxy-scale Understanding",
+     "venue": "CVPR 2025 Highlight",
+     "main_conference": true,
+     "note_en": "Adds non-Euclidean geometry to VLMs for galaxies.",
+     "note_zh": "把非欧几何引入 VLM，用于理解星系。"
+    },
+    {
+     "arxiv": "2412.02527",
+     "title": "The Multimodal Universe: Enabling Large-Scale Machine Learning with 100TB of Astronomical Scientific Data",
+     "venue": "NeurIPS 2024",
+     "main_conference": true,
+     "note_en": "100 TB of images, spectra and time series.",
+     "note_zh": "100 TB 图像、光谱与时间序列数据。"
+    },
+    {
+     "arxiv": "2603.24696",
+     "title": "LLaVA-LE: Large Language-and-Vision Assistant for Lunar Exploration",
+     "venue": "CVPR 2026 Workshop",
+     "main_conference": false,
+     "note_en": "A lunar visual assistant, released with the LUCID dataset.",
+     "note_zh": "面向月球的视觉语言助手，同时发布 LUCID 数据集。"
+    },
+    {
+     "arxiv": "2602.13961",
+     "title": "MarsRetrieval: Benchmarking Vision-Language Models for Planetary-Scale Geospatial Retrieval on Mars",
+     "venue": "arXiv 2026",
+     "main_conference": false,
+     "note_en": "Image-text retrieval benchmark for Mars.",
+     "note_zh": "火星图文检索评测。"
+    }
+   ],
+   "datasets": [
+    {
+     "name": "LUCID",
+     "url": "https://huggingface.co/datasets/pcvlab/lucid",
+     "license": "CC BY 4.0",
+     "note_en": "96k lunar images with captions, 81k question-answer pairs",
+     "note_zh": "9.6 万张月面图像及描述，8.1 万组问答"
+    },
+    {
+     "name": "Moonstone",
+     "url": "https://huggingface.co/datasets/ayushprd/Moonstone",
+     "license": "CC BY 4.0",
+     "note_en": "28-channel global lunar maps at about 237 m per pixel",
+     "note_zh": "28 通道全月数据，约 237 米/像素"
+    },
+    {
+     "name": "Multimodal Universe",
+     "url": "https://huggingface.co/MultimodalUniverse",
+     "license": "Varies by source",
+     "note_en": "DESI, SDSS, JWST, Gaia, TESS and more",
+     "note_zh": "DESI、SDSS、JWST、Gaia、TESS 等"
+    },
+    {
+     "name": "COSMIO",
+     "url": "https://github.com/fw-ic/COSMIO",
+     "license": "See repository",
+     "note_en": "Cross-survey imputation benchmark code",
+     "note_zh": "跨巡天模态补全评测代码"
+    },
+    {
+     "name": "MarsRetrieval",
+     "url": "https://huggingface.co/collections/SUSTech/marsretrieval",
+     "license": "See dataset pages",
+     "note_en": "Mars retrieval tasks",
+     "note_zh": "火星检索任务合集"
+    },
+    {
+     "name": "AstroMMBench",
+     "url": "https://huggingface.co/datasets/sjh11/AstroMMBench",
+     "license": "Not stated",
+     "note_en": "Multimodal astronomy questions",
+     "note_zh": "天文多模态评测题"
+    },
+    {
+     "name": "AstroLLaVA Conversations",
+     "url": "https://huggingface.co/datasets/UniverseTBD/AstroLLaVA_convos",
+     "license": "CC BY-SA 4.0",
+     "note_en": "Conversations about astronomical images",
+     "note_zh": "天文图像对话"
+    }
+   ]
+  },
+  {
+   "id": "agent",
+   "name": "Kosmind-Agent",
+   "en": "Agents for science and missions",
+   "zh": "科研与任务智能体",
+   "planned_benchmark": "MissionAgent",
+   "papers": [
+    {
+     "arxiv": "2505.19897",
+     "title": "ScienceBoard: Evaluating Multimodal Autonomous Agents in Realistic Scientific Workflows",
+     "venue": "ICLR 2026",
+     "main_conference": true,
+     "note_en": "Multimodal agents operating real scientific software.",
+     "note_zh": "评测多模态智能体操作真实科研软件。"
+    },
+    {
+     "arxiv": "2504.04160",
+     "title": "OrbitZoo: Real Orbital Systems Challenges for Reinforcement Learning",
+     "venue": "NeurIPS 2025",
+     "main_conference": true,
+     "note_en": "Collision avoidance and station-keeping in orbit.",
+     "note_zh": "在轨避碰、轨道保持等多智能体环境。"
+    },
+    {
+     "arxiv": "2501.18411",
+     "title": "Gravity-Bench-v1: A Benchmark on Gravitational Physics Discovery for Agents",
+     "venue": "ICML 2025",
+     "main_conference": true,
+     "note_en": "Agents discover hidden gravitational physics.",
+     "note_zh": "让智能体自己发现隐藏的引力规律。"
+    },
+    {
+     "arxiv": "2505.20538",
+     "title": "AstroVisBench: A Code Benchmark for Scientific Computing and Visualization in Astronomy",
+     "venue": "NeurIPS 2025",
+     "main_conference": true,
+     "note_en": "Writing astronomy analysis and plotting code.",
+     "note_zh": "评测天文计算与可视化代码能力。"
+    },
+    {
+     "arxiv": "2601.11354",
+     "title": "AstroAgentBench: Evaluating Agentic Planning on Space Mission Planning Tasks",
+     "venue": "AACL-IJCNLP 2026",
+     "main_conference": false,
+     "note_en": "Agent planning for space missions.",
+     "note_zh": "评测智能体的太空任务规划能力。"
+    },
+    {
+     "arxiv": "2604.15664",
+     "title": "Stargazer: A Scalable Model-Fitting Benchmark Environment for AI Agents under Astrophysical Constraints",
+     "venue": "arXiv 2026",
+     "main_conference": false,
+     "note_en": "Agents fit exoplanet models in a feedback loop.",
+     "note_zh": "智能体在反馈循环中拟合系外行星模型。"
+    },
+    {
+     "arxiv": "2510.24591",
+     "title": "ReplicationBench: Can AI Agents Replicate Astrophysics Research Papers?",
+     "venue": "arXiv 2025",
+     "main_conference": false,
+     "note_en": "Can agents reproduce astrophysics papers?",
+     "note_zh": "智能体能否复现天体物理论文？"
+    }
+   ],
+   "datasets": [
+    {
+     "name": "AstroVisBench",
+     "url": "https://huggingface.co/datasets/sebajoe/AstroVisBench",
+     "license": "CC BY 3.0 on HF, CC BY-SA 4.0 on GitHub",
+     "note_en": "Notebook tasks for astronomy code",
+     "note_zh": "天文代码与可视化任务"
+    },
+    {
+     "name": "Stargazer",
+     "url": "https://github.com/AIPS-UofT/Stargazer",
+     "license": "See repository",
+     "note_en": "Model-fitting environment for agents",
+     "note_zh": "智能体模型拟合环境"
+    },
+    {
+     "name": "ScienceBoard",
+     "url": "https://qiushisun.github.io/ScienceBoard-Home/",
+     "license": "See project page",
+     "note_en": "Scientific software environment for agents",
+     "note_zh": "科研软件智能体环境"
+    },
+    {
+     "name": "KSPDG",
+     "url": "https://github.com/ARCLab-MIT/kspdg",
+     "license": "See repository",
+     "note_en": "Spacecraft control in Kerbal Space Program",
+     "note_zh": "坎巴拉太空计划中的航天器控制"
+    },
+    {
+     "name": "LLM-IOAA",
+     "url": "https://github.com/OSU-NLP-Group/LLM-IOAA",
+     "license": "See repository",
+     "note_en": "Astronomy olympiad problems, 2022 to 2025",
+     "note_zh": "2022 至 2025 年天文奥赛题"
+    }
+   ]
+  },
+  {
+   "id": "vision",
+   "name": "Kosmind-Vision",
+   "en": "Planetary and deep-space vision",
+   "zh": "行星与深空视觉",
+   "planned_benchmark": "CrossPlanet",
+   "papers": [
+    {
+     "arxiv": "2604.02719",
+     "title": "MOMO: Mars Orbital Model Foundation Model for Mars Orbital Applications",
+     "venue": "CVPR 2026",
+     "main_conference": true,
+     "note_en": "Merges three Mars orbital sensors into one model.",
+     "note_zh": "融合三种火星轨道传感器的基础模型。"
+    },
+    {
+     "arxiv": "2608.29145",
+     "title": "STARLINC: Satellite Trail Artifact Removal using Inter-Frame Correlation",
+     "venue": "ECCV 2026",
+     "main_conference": true,
+     "note_en": "Removes satellite trails from sky images.",
+     "note_zh": "去除天文图像里的卫星划痕。"
+    },
+    {
+     "arxiv": "2510.24010",
+     "title": "Mars-Bench: A Benchmark for Evaluating Foundation Models for Mars Science Tasks",
+     "venue": "NeurIPS 2025",
+     "main_conference": true,
+     "note_en": "Classification, segmentation and detection on Mars.",
+     "note_zh": "火星分类、分割与检测统一评测。"
+    },
+    {
+     "arxiv": "2508.07847",
+     "title": "Deep Space Weather Model: Long-Range Solar Flare Prediction from Multi-Wavelength Images",
+     "venue": "ICCV 2025",
+     "main_conference": true,
+     "note_en": "Forecasts solar flares from multi-wavelength images.",
+     "note_zh": "用多波段图像预测太阳耀斑。"
+    },
+    {
+     "arxiv": "2503.17117",
+     "title": "A New Statistical Model of Star Speckles for Learning to Detect and Characterize Exoplanets in Direct Imaging Observations",
+     "venue": "CVPR 2025",
+     "main_conference": true,
+     "note_en": "Finds exoplanets hidden in starlight.",
+     "note_zh": "从星光噪声中找出系外行星。"
+    },
+    {
+     "arxiv": "2410.05182",
+     "title": "MARs: Multi-view Attention Regularizations for Patch-based Feature Recognition of Space Terrain",
+     "venue": "ECCV 2024",
+     "main_conference": true,
+     "note_en": "Terrain landmarks for landing; introduces Luna-1.",
+     "note_zh": "用于着陆导航的地形特征识别，发布 Luna-1。"
+    }
+   ],
+   "datasets": [
+    {
+     "name": "AI4Mars",
+     "url": "https://zenodo.org/records/15995036",
+     "license": "CC BY 4.0",
+     "note_en": "17.8 GB of rover-view terrain labels",
+     "note_zh": "17.8 GB，火星车视角地形分割"
+    },
+    {
+     "name": "Mars-Bench",
+     "url": "https://zenodo.org/communities/mars-bench/records",
+     "license": "CC BY 4.0 on the subsets we checked",
+     "note_en": "Collection of Mars vision tasks",
+     "note_zh": "火星视觉任务合集"
+    },
+    {
+     "name": "SomBench craters (NAC)",
+     "url": "https://huggingface.co/datasets/nasa-ibm-ai4science/Sombench-NAC-Crater-Detection",
+     "license": "CC BY 4.0",
+     "note_en": "408 hand-labelled lunar tiles, a quick start",
+     "note_zh": "408 张手工标注月面图块，适合上手"
+    },
+    {
+     "name": "CraterBench-R",
+     "url": "https://huggingface.co/datasets/jfang/CraterBench-R",
+     "license": "CC BY 4.0",
+     "note_en": "50k gallery craters, 5k verified queries",
+     "note_zh": "5 万个图库陨石坑，5000 张核验查询图"
+    },
+    {
+     "name": "Galaxy Zoo Evo",
+     "url": "https://huggingface.co/datasets/mwalmsley/gz_evo",
+     "license": "CC BY-NC-SA 4.0",
+     "note_en": "Non-commercial; trained models must be open-sourced on publication",
+     "note_zh": "非商用；发表时须开源所训模型"
+    },
+    {
+     "name": "Galaxy10 DECaLS",
+     "url": "https://zenodo.org/records/10845026",
+     "license": "CC BY 4.0",
+     "note_en": "5.5 GB of galaxy types for beginners",
+     "note_zh": "5.5 GB，星系形态入门数据"
+    },
+    {
+     "name": "SPEED+",
+     "url": "https://zenodo.org/records/5588480",
+     "license": "CC BY 4.0",
+     "note_en": "16.9 GB for spacecraft pose estimation",
+     "note_zh": "16.9 GB，航天器位姿估计"
+    }
+   ]
+  },
+  {
+   "id": "gen",
+   "name": "Kosmind-Gen",
+   "en": "Generative AI and 3D worlds",
+   "zh": "生成式 AI 与三维世界",
+   "planned_benchmark": "TerraGen",
+   "papers": [
+    {
+     "arxiv": "2606.00803",
+     "title": "Generative Diffusion Priors for 3D Mapping of the Dark Universe",
+     "venue": "CVPR 2026 Highlight",
+     "main_conference": true,
+     "note_en": "Maps dark matter in 3D with diffusion priors.",
+     "note_zh": "用扩散先验重建暗物质三维分布。"
+    },
+    {
+     "arxiv": "2602.08029",
+     "title": "Dynamic Black-hole Emission Tomography with Physics-informed Neural Fields",
+     "venue": "CVPR 2026",
+     "main_conference": true,
+     "note_en": "Recovers moving gas around a black hole in 3D.",
+     "note_zh": "重建黑洞周围气体的三维动态。"
+    },
+    {
+     "arxiv": "2603.26777",
+     "title": "BHCast: Unlocking Black Hole Plasma Dynamics from a Single Blurry Image with Long-Term Forecasting",
+     "venue": "CVPR 2026",
+     "main_conference": true,
+     "note_en": "Forecasts black-hole dynamics from one blurry image.",
+     "note_zh": "从一张模糊图像预测黑洞等离子体演化。"
+    },
+    {
+     "arxiv": "2607.01851",
+     "title": "Geometric Foundation Model Distillation for Efficient Lunar 3D Reconstruction",
+     "venue": "ECCV 2026",
+     "main_conference": true,
+     "note_en": "Shrinks 3D foundation models for onboard use.",
+     "note_zh": "压缩三维基础模型，便于星上部署。"
+    },
+    {
+     "arxiv": "2605.03749",
+     "title": "FluxFlow: Conservative Flow-Matching for Astronomical Image Super-Resolution",
+     "venue": "NeurIPS 2026",
+     "main_conference": true,
+     "note_en": "Space-quality images from ground telescopes.",
+     "note_zh": "让地面望远镜图像接近空间望远镜质量。"
+    },
+    {
+     "arxiv": "2606.18338",
+     "title": "ThousandWorlds: A benchmark for emulating the climates of potentially habitable exoplanets",
+     "venue": "NeurIPS 2026",
+     "main_conference": true,
+     "note_en": "Emulates climates of possibly habitable planets.",
+     "note_zh": "模拟可能宜居的系外行星气候。"
+    },
+    {
+     "arxiv": "2610.07110",
+     "title": "MoonGS: High-quality Representation of the Lunar Surface via Gaussian Splatting Using Robust Depth Features from Image Pairs",
+     "venue": "arXiv 2026",
+     "main_conference": false,
+     "note_en": "Gaussian splatting for the lunar surface.",
+     "note_zh": "月面高斯泼溅重建。"
+    }
+   ],
+   "datasets": [
+    {
+     "name": "HiRISE terrain models",
+     "url": "https://www.uahirise.org/dtm/",
+     "license": "See website",
+     "note_en": "High-resolution Mars elevation models",
+     "note_zh": "火星高分辨率数字地形"
+    },
+    {
+     "name": "LROC products",
+     "url": "https://data.lroc.im-ldi.com/lroc/rdr_product_select",
+     "license": "See website",
+     "note_en": "Lunar orbital images and terrain",
+     "note_zh": "月球轨道影像与地形产品"
+    },
+    {
+     "name": "MoonBlender",
+     "url": "https://modelscope.cn/datasets/xiaoc57/MoonBlender/",
+     "license": "See website",
+     "note_en": "Lunar 3D reconstruction data from MoonGS",
+     "note_zh": "MoonGS 配套月面三维数据"
+    },
+    {
+     "name": "ThousandWorlds",
+     "url": "https://github.com/astroautomata/ThousandWorlds",
+     "license": "See repository",
+     "note_en": "Exoplanet climate simulations and code",
+     "note_zh": "系外行星气候模拟与代码"
+    },
+    {
+     "name": "SimMars6K",
+     "url": "https://zenodo.org/records/7707898",
+     "license": "CC BY 4.0",
+     "note_en": "13.6 GB of simulated Mars data",
+     "note_zh": "13.6 GB，火星仿真数据"
+    },
+    {
+     "name": "MOMO pre-training data",
+     "url": "https://huggingface.co/datasets/Mirali33/MOMO-pretraining-data",
+     "license": "CC BY 4.0",
+     "note_en": "HiRISE, CTX and THEMIS orbital images",
+     "note_zh": "HiRISE、CTX、THEMIS 轨道影像"
+    }
+   ]
+  },
+  {
+   "id": "rover",
+   "name": "Kosmind-Rover",
+   "en": "Embodied AI beyond Earth",
+   "zh": "地外具身智能",
+   "planned_benchmark": "RoverVLA",
+   "papers": [
+    {
+     "arxiv": "2610.19224",
+     "title": "End-to-End Vision-Language-Action Policies for Autonomous Lunar Rover Docking",
+     "venue": "arXiv 2026",
+     "main_conference": false,
+     "note_en": "A VLA policy that docks a lunar rover.",
+     "note_zh": "端到端 VLA 月球车对接策略。"
+    },
+    {
+     "arxiv": "2610.32596",
+     "title": "OWLS: Open-world Language-conditioned Speed Fields for Zero-Shot Rover Navigation",
+     "venue": "arXiv 2026",
+     "main_conference": false,
+     "note_en": "Steers rover speed with open-world language.",
+     "note_zh": "用自然语言控制漫游车零样本导航。"
+    },
+    {
+     "arxiv": "2610.31064",
+     "title": "AstroBench: Benchmarking Free-Floating Capture and Space Robotic Manipulation",
+     "venue": "arXiv 2026",
+     "main_conference": false,
+     "note_en": "Catching free-floating objects in orbit.",
+     "note_zh": "在轨自由漂浮目标抓捕评测。"
+    },
+    {
+     "arxiv": "2610.28465",
+     "title": "MARE: Shadow-Aware Simulation and Ground Truth for Lunar Rover Perception Under Low Sun",
+     "venue": "arXiv 2026",
+     "main_conference": false,
+     "note_en": "Simulates harsh low-Sun shadows on the Moon.",
+     "note_zh": "模拟月面低太阳角下的强阴影。"
+    },
+    {
+     "arxiv": "2508.11503",
+     "title": "Sim2Dust: Mastering Dynamic Waypoint Tracking on Granular Media",
+     "venue": "iSpaRo 2025",
+     "main_conference": false,
+     "note_en": "Learning to drive on loose, dusty ground.",
+     "note_zh": "学习在松软沙尘地面上行驶。"
+    },
+    {
+     "arxiv": "2509.23328",
+     "title": "Space Robotics Bench: Robot Learning Beyond Earth",
+     "venue": "arXiv 2025",
+     "main_conference": false,
+     "note_en": "An open framework for robot learning in space.",
+     "note_zh": "开放的太空机器人学习框架。"
+    }
+   ],
+   "datasets": [
+    {
+     "name": "MARE dataset",
+     "url": "https://huggingface.co/datasets/raulcastar/mare-lunar-rover-dataset",
+     "license": "CC BY 4.0",
+     "note_en": "5,040 samples with depth, shadow and event data",
+     "note_zh": "5040 个样本，含深度、阴影与事件数据"
+    },
+    {
+     "name": "LuSNAR",
+     "url": "https://huggingface.co/datasets/xuboluo2001/LuSNAR",
+     "license": "MIT",
+     "note_en": "Multi-sensor lunar navigation data",
+     "note_zh": "月面多传感器导航数据"
+    },
+    {
+     "name": "Space Robotics Bench",
+     "url": "https://github.com/AndrejOrsula/space_robotics_bench",
+     "license": "MIT or Apache 2.0",
+     "note_en": "Simulation tasks for space robots",
+     "note_zh": "太空机器人仿真任务"
+    },
+    {
+     "name": "OmniLRS",
+     "url": "https://github.com/OmniLRS/OmniLRS",
+     "license": "BSD 3-Clause",
+     "note_en": "Lunar robotics simulator on Omniverse",
+     "note_zh": "基于 Omniverse 的月球机器人模拟器"
+    },
+    {
+     "name": "RLRoverLab",
+     "url": "https://github.com/abmoRobotics/RLRoverLab",
+     "license": "See repository",
+     "note_en": "Rover reinforcement learning in Isaac Sim",
+     "note_zh": "Isaac Sim 漫游车强化学习环境"
+    },
+    {
+     "name": "AstroBench",
+     "url": "https://github.com/AstroUpLab/AstroBench",
+     "license": "See repository",
+     "note_en": "Orbital capture and manipulation tasks",
+     "note_zh": "在轨抓捕与操作任务"
+    },
+    {
+     "name": "Planetary emulation terrain",
+     "url": "https://starslab.ca/enav-planetary-dataset/",
+     "license": "See website",
+     "note_en": "Real rover drives on Mars-like ground",
+     "note_zh": "真实漫游车在类火星地形的行驶数据"
+    }
+   ]
+  }
+ ],
+ "archives": [
+  {
+   "name": "NASA PDS Imaging",
+   "url": "https://pds-imaging.jpl.nasa.gov/"
+  },
+  {
+   "name": "PDS Geosciences",
+   "url": "https://pds-geosciences.wustl.edu/"
+  },
+  {
+   "name": "Orbital Data Explorer",
+   "url": "https://ode.rsl.wustl.edu/"
+  },
+  {
+   "name": "USGS Moon craters",
+   "url": "https://astrogeology.usgs.gov/search/map/moon_crater_database_v1_robbins"
+  },
+  {
+   "name": "USGS Mars craters",
+   "url": "https://astrogeology.usgs.gov/search/map/mars_crater_database_robbins"
+  },
+  {
+   "name": "China's lunar and planetary data",
+   "url": "https://moon.bao.ac.cn/"
+  },
+  {
+   "name": "MAST: Hubble, JWST, TESS",
+   "url": "https://archive.stsci.edu/"
+  },
+  {
+   "name": "NASA Exoplanet Archive",
+   "url": "https://exoplanetarchive.ipac.caltech.edu/"
+  },
+  {
+   "name": "SDSS DR19",
+   "url": "https://www.sdss.org/dr19/"
+  }
+ ]
+}
