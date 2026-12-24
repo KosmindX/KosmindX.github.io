@@ -92,6 +92,23 @@ dict(id='rover',name='Kosmind-Rover',en='Embodied AI beyond Earth',zh='地外具
  ('RLRoverLab',G+'abmoRobotics/RLRoverLab','See repository','Rover reinforcement learning in Isaac Sim','Isaac Sim 漫游车强化学习环境'),
  ('AstroBench',G+'AstroUpLab/AstroBench','See repository','Orbital capture and manipulation tasks','在轨抓捕与操作任务'),
  ('Planetary emulation terrain','https://starslab.ca/enav-planetary-dataset/','See website','Real rover drives on Mars-like ground','真实漫游车在类火星地形的行驶数据')]),
+dict(id='compute',unit=('tools','工具'),name='Kosmind-Compute',en='AI computing in space',zh='太空 AI 算力',
+ ien='Run multimodal models on satellites and rovers with little power, little memory and constant radiation.',
+ izh='让多模态模型在供电少、内存小、辐射不断的卫星和火星车上可靠运行。',
+ papers=[
+ ('2606.18271','NAVI-Orbital: First In-Orbit Demonstration of a Zero-Shot Vision-Language Model for Autonomous Earth Observation','arXiv 2026',0,'Ran Gemma 3 on a satellite in April 2026 to describe the images it had just taken.','2026 年 4 月在卫星上运行 Gemma 3，直接描述刚拍到的图像。'),
+ ('2610.27621','A Radiation-Hardened, Fault-Aware Quantized Neural Network That Self-Heals','arXiv 2026',0,'Repairs damaged weights at run time without keeping spare copies.','不存备份，在运行时修复被辐射破坏的权重。'),
+ ('2610.03117','Exploring the Trade-Off Between Structured Pruning and Fault Tolerance in Deep Neural Networks for Space Applications','SPAICE 2026',0,'Smaller networks are more fragile per run, but finish sooner and so meet fewer faults.','网络剪小后单次更脆弱，但跑得更快，遇到故障的机会也更少。'),
+ ('2610.29302','Compressing Onboard Language Models for Space Robots under a Behavioral-Fidelity Requirement','arXiv 2026',0,'Shrinks language models to 3 or 4 bits while staying close to the original behaviour.','把语言模型压缩到 3 或 4 比特，同时尽量保持原有行为。'),
+ ('2609.03318','Iapetus: Content-Aware Hierarchical Scheduling for Collaborative ViT Inference in LEO Satellite Networks','arXiv 2026',0,'Splits vision transformers across satellites, tested with a Jetson board in the loop.','把视觉 Transformer 拆到多颗卫星上运行，并接入 Jetson 开发板测试。'),
+ ('2606.26150','Hot AI in Cold Space: Thermal-Crosstalk-Aware Scheduling for Sustainable Orbital AI Clusters',"HotCarbon 2026",0,'Moves work between chips to avoid heat building up in orbit.','在芯片之间调度任务，避免热量在轨道上堆积。'),
+ ('2611.40049','AstraLLM: Serving Multi-Turn LLM Sessions Across Orbital Data-Center Satellites','arXiv 2026',0,'Keeps a conversation going as satellites move, in simulation.','在模拟中解决卫星移动时多轮对话如何接续。'),
+ ('2611.35599','AsterMind V1: Exploring Space Intelligence','arXiv 2026',0,'An open simulator that joins orbits, computing and communication.','把轨道、计算和通信放在一起的开源模拟框架。')],
+ data=[('PASEOS',G+'aidotse/PASEOS','GPL 3.0','Simulates the operating conditions of multiple spacecraft','模拟多个航天器的运行环境'),
+ ('AsterMind',G+'GUANYU-Tech/AsterMind','See repository','Simulator for language models served from orbit','轨道大模型服务模拟器'),
+ ('cote',G+'CMUAbstract/cote','MIT','Orbital edge computing simulator','轨道边缘计算模拟器'),
+ ('PyTorchFI',G+'pytorchfi/pytorchfi','See repository','Injects faults into PyTorch models while they run','在 PyTorch 模型运行时注入故障'),
+ ('Hypatia',G+'snkas/hypatia','See repository','Low Earth orbit satellite network simulator','低轨卫星网络模拟器')]),
 ]
 ARCHIVES=[('NASA PDS Imaging','https://pds-imaging.jpl.nasa.gov/'),('PDS Geosciences','https://pds-geosciences.wustl.edu/'),('Orbital Data Explorer','https://ode.rsl.wustl.edu/'),('USGS Moon craters','https://astrogeology.usgs.gov/search/map/moon_crater_database_v1_robbins'),('USGS Mars craters','https://astrogeology.usgs.gov/search/map/mars_crater_database_robbins'),("China's lunar and planetary data",'https://moon.bao.ac.cn/'),('MAST: Hubble, JWST, TESS','https://archive.stsci.edu/'),('NASA Exoplanet Archive','https://exoplanetarchive.ipac.caltech.edu/'),('SDSS DR19','https://www.sdss.org/dr19/')]
 
@@ -99,7 +116,9 @@ ARCHIVES=[('NASA PDS Imaging','https://pds-imaging.jpl.nasa.gov/'),('PDS Geoscie
 BLOGS=[('rover',"NASA's Perseverance Rover Completes First AI-Planned Drive on Mars",'https://www.nasa.gov/missions/mars-2020-perseverance/perseverance-rover/nasas-perseverance-rover-completes-first-ai-planned-drive-on-mars','NASA, Jan 2026','Vision-language models chose the waypoints for two real Mars drives. Engineers checked the plans before sending them.','视觉语言模型为两次真实火星行驶规划路径点，工程师核对后才发送。'),
 ('rover',"Claude AI Powers NASA's First AI-Planned Mars Rover Drive",'https://www.anthropic.com/features/claude-on-mars','Anthropic','How Claude wrote the rover commands for those two drives.','介绍 Claude 如何为这两次行驶编写火星车指令。'),
 ('rover',"Astrolab's upcoming rover will run the first LLMs on the moon",'https://www.technologyreview.com/2026/10/20/1147360/astrolab-upcoming-rover-llms-on-the-moon/','MIT Technology Review, Oct 2026','A plan to run language models on a lunar rover. Not yet a result.','计划在月球车上运行大语言模型，目前还不是实测结果。'),
-('mm','NASA, IBM Launch AI Foundation Model for Lunar Science','https://science.nasa.gov/science-research/artificial-intelligence-lunar-foundation-model/','NASA Science, Sep 2026','An open lunar model trained on about 2 million orbital image tiles.','开放的月球基础模型，用约 200 万张轨道图像切片训练。')]
+('mm','NASA, IBM Launch AI Foundation Model for Lunar Science','https://science.nasa.gov/science-research/artificial-intelligence-lunar-foundation-model/','NASA Science, Sep 2026','An open lunar model trained on about 2 million orbital image tiles.','开放的月球基础模型，用约 200 万张轨道图像切片训练。'),
+('compute','Exploring a space-based, scalable AI infrastructure system design','https://research.google/blog/exploring-a-space-based-scalable-ai-infrastructure-system-design/','Google Research, Nov 2025','Includes proton-beam radiation tests of a TPU. Memory was the most sensitive part.','包含 TPU 的质子束辐射测试，内存是最敏感的部件。'),
+('compute',"Nvidia-backed Starcloud trains first AI model in space",'https://www.cnbc.com/2025/12/10/nvidia-backed-starcloud-trains-first-ai-model-in-space-orbital-data-centers.html','CNBC, Dec 2025','A single satellite with one H100 GPU. A test, not a data centre.','一颗卫星搭载一块 H100，属于试验，还不是数据中心。')]
 # Ideas to try: title and question in English and Chinese, then (label, text) pairs. Links are written [text](url).
 IDEAS=[dict(en='Go, probe or stop?',zh='走、试，还是停？',
  qen='A rover stuck in soft sand may never get out. When a small onboard multimodal model is unsure about the ground, can it look again or test the surface with a wheel before it commits?',

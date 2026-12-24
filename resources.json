@@ -579,6 +579,115 @@
      "note_zh": "真实漫游车在类火星地形的行驶数据"
     }
    ]
+  },
+  {
+   "id": "compute",
+   "name": "Kosmind-Compute",
+   "en": "AI computing in space",
+   "zh": "太空 AI 算力",
+   "papers": [
+    {
+     "arxiv": "2606.18271",
+     "title": "NAVI-Orbital: First In-Orbit Demonstration of a Zero-Shot Vision-Language Model for Autonomous Earth Observation",
+     "venue": "arXiv 2026",
+     "main_conference": false,
+     "note_en": "Ran Gemma 3 on a satellite in April 2026 to describe the images it had just taken.",
+     "note_zh": "2026 年 4 月在卫星上运行 Gemma 3，直接描述刚拍到的图像。"
+    },
+    {
+     "arxiv": "2610.27621",
+     "title": "A Radiation-Hardened, Fault-Aware Quantized Neural Network That Self-Heals",
+     "venue": "arXiv 2026",
+     "main_conference": false,
+     "note_en": "Repairs damaged weights at run time without keeping spare copies.",
+     "note_zh": "不存备份，在运行时修复被辐射破坏的权重。"
+    },
+    {
+     "arxiv": "2610.03117",
+     "title": "Exploring the Trade-Off Between Structured Pruning and Fault Tolerance in Deep Neural Networks for Space Applications",
+     "venue": "SPAICE 2026",
+     "main_conference": false,
+     "note_en": "Smaller networks are more fragile per run, but finish sooner and so meet fewer faults.",
+     "note_zh": "网络剪小后单次更脆弱，但跑得更快，遇到故障的机会也更少。"
+    },
+    {
+     "arxiv": "2610.29302",
+     "title": "Compressing Onboard Language Models for Space Robots under a Behavioral-Fidelity Requirement",
+     "venue": "arXiv 2026",
+     "main_conference": false,
+     "note_en": "Shrinks language models to 3 or 4 bits while staying close to the original behaviour.",
+     "note_zh": "把语言模型压缩到 3 或 4 比特，同时尽量保持原有行为。"
+    },
+    {
+     "arxiv": "2609.03318",
+     "title": "Iapetus: Content-Aware Hierarchical Scheduling for Collaborative ViT Inference in LEO Satellite Networks",
+     "venue": "arXiv 2026",
+     "main_conference": false,
+     "note_en": "Splits vision transformers across satellites, tested with a Jetson board in the loop.",
+     "note_zh": "把视觉 Transformer 拆到多颗卫星上运行，并接入 Jetson 开发板测试。"
+    },
+    {
+     "arxiv": "2606.26150",
+     "title": "Hot AI in Cold Space: Thermal-Crosstalk-Aware Scheduling for Sustainable Orbital AI Clusters",
+     "venue": "HotCarbon 2026",
+     "main_conference": false,
+     "note_en": "Moves work between chips to avoid heat building up in orbit.",
+     "note_zh": "在芯片之间调度任务，避免热量在轨道上堆积。"
+    },
+    {
+     "arxiv": "2611.40049",
+     "title": "AstraLLM: Serving Multi-Turn LLM Sessions Across Orbital Data-Center Satellites",
+     "venue": "arXiv 2026",
+     "main_conference": false,
+     "note_en": "Keeps a conversation going as satellites move, in simulation.",
+     "note_zh": "在模拟中解决卫星移动时多轮对话如何接续。"
+    },
+    {
+     "arxiv": "2611.35599",
+     "title": "AsterMind V1: Exploring Space Intelligence",
+     "venue": "arXiv 2026",
+     "main_conference": false,
+     "note_en": "An open simulator that joins orbits, computing and communication.",
+     "note_zh": "把轨道、计算和通信放在一起的开源模拟框架。"
+    }
+   ],
+   "datasets": [
+    {
+     "name": "PASEOS",
+     "url": "https://github.com/aidotse/PASEOS",
+     "license": "GPL 3.0",
+     "note_en": "Simulates the operating conditions of multiple spacecraft",
+     "note_zh": "模拟多个航天器的运行环境"
+    },
+    {
+     "name": "AsterMind",
+     "url": "https://github.com/GUANYU-Tech/AsterMind",
+     "license": "See repository",
+     "note_en": "Simulator for language models served from orbit",
+     "note_zh": "轨道大模型服务模拟器"
+    },
+    {
+     "name": "cote",
+     "url": "https://github.com/CMUAbstract/cote",
+     "license": "MIT",
+     "note_en": "Orbital edge computing simulator",
+     "note_zh": "轨道边缘计算模拟器"
+    },
+    {
+     "name": "PyTorchFI",
+     "url": "https://github.com/pytorchfi/pytorchfi",
+     "license": "See repository",
+     "note_en": "Injects faults into PyTorch models while they run",
+     "note_zh": "在 PyTorch 模型运行时注入故障"
+    },
+    {
+     "name": "Hypatia",
+     "url": "https://github.com/snkas/hypatia",
+     "license": "See repository",
+     "note_en": "Low Earth orbit satellite network simulator",
+     "note_zh": "低轨卫星网络模拟器"
+    }
+   ]
   }
  ],
  "blogs": [
@@ -613,6 +722,22 @@
    "source": "NASA Science, Sep 2026",
    "note_en": "An open lunar model trained on about 2 million orbital image tiles.",
    "note_zh": "开放的月球基础模型，用约 200 万张轨道图像切片训练。"
+  },
+  {
+   "module": "compute",
+   "title": "Exploring a space-based, scalable AI infrastructure system design",
+   "url": "https://research.google/blog/exploring-a-space-based-scalable-ai-infrastructure-system-design/",
+   "source": "Google Research, Nov 2025",
+   "note_en": "Includes proton-beam radiation tests of a TPU. Memory was the most sensitive part.",
+   "note_zh": "包含 TPU 的质子束辐射测试，内存是最敏感的部件。"
+  },
+  {
+   "module": "compute",
+   "title": "Nvidia-backed Starcloud trains first AI model in space",
+   "url": "https://www.cnbc.com/2025/12/10/nvidia-backed-starcloud-trains-first-ai-model-in-space-orbital-data-centers.html",
+   "source": "CNBC, Dec 2025",
+   "note_en": "A single satellite with one H100 GPU. A test, not a data centre.",
+   "note_zh": "一颗卫星搭载一块 H100，属于试验，还不是数据中心。"
   }
  ],
  "ideas": [

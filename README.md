@@ -127,12 +127,35 @@ A rover stuck in soft sand may never get out. When a small onboard multimodal mo
 | [AstroBench](https://github.com/AstroUpLab/AstroBench) | See repository | Orbital capture and manipulation tasks |
 | [Planetary emulation terrain](https://starslab.ca/enav-planetary-dataset/) | See website | Real rover drives on Mars-like ground |
 
+## Kosmind-Compute: AI computing in space
+
+| Venue | Paper |
+|---|---|
+| arXiv 2026 | [NAVI-Orbital: First In-Orbit Demonstration of a Zero-Shot Vision-Language Model for Autonomous Earth Observation](https://arxiv.org/abs/2606.18271) |
+| arXiv 2026 | [A Radiation-Hardened, Fault-Aware Quantized Neural Network That Self-Heals](https://arxiv.org/abs/2610.27621) |
+| SPAICE 2026 | [Exploring the Trade-Off Between Structured Pruning and Fault Tolerance in Deep Neural Networks for Space Applications](https://arxiv.org/abs/2610.03117) |
+| arXiv 2026 | [Compressing Onboard Language Models for Space Robots under a Behavioral-Fidelity Requirement](https://arxiv.org/abs/2610.29302) |
+| arXiv 2026 | [Iapetus: Content-Aware Hierarchical Scheduling for Collaborative ViT Inference in LEO Satellite Networks](https://arxiv.org/abs/2609.03318) |
+| HotCarbon 2026 | [Hot AI in Cold Space: Thermal-Crosstalk-Aware Scheduling for Sustainable Orbital AI Clusters](https://arxiv.org/abs/2606.26150) |
+| arXiv 2026 | [AstraLLM: Serving Multi-Turn LLM Sessions Across Orbital Data-Center Satellites](https://arxiv.org/abs/2611.40049) |
+| arXiv 2026 | [AsterMind V1: Exploring Space Intelligence](https://arxiv.org/abs/2611.35599) |
+
+| Tool | Licence | Notes |
+|---|---|---|
+| [PASEOS](https://github.com/aidotse/PASEOS) | GPL 3.0 | Simulates the operating conditions of multiple spacecraft |
+| [AsterMind](https://github.com/GUANYU-Tech/AsterMind) | See repository | Simulator for language models served from orbit |
+| [cote](https://github.com/CMUAbstract/cote) | MIT | Orbital edge computing simulator |
+| [PyTorchFI](https://github.com/pytorchfi/pytorchfi) | See repository | Injects faults into PyTorch models while they run |
+| [Hypatia](https://github.com/snkas/hypatia) | See repository | Low Earth orbit satellite network simulator |
+
 ## Blogs and news
 
 - [NASA's Perseverance Rover Completes First AI-Planned Drive on Mars](https://www.nasa.gov/missions/mars-2020-perseverance/perseverance-rover/nasas-perseverance-rover-completes-first-ai-planned-drive-on-mars) (NASA, Jan 2026). Vision-language models chose the waypoints for two real Mars drives. Engineers checked the plans before sending them.
 - [Claude AI Powers NASA's First AI-Planned Mars Rover Drive](https://www.anthropic.com/features/claude-on-mars) (Anthropic). How Claude wrote the rover commands for those two drives.
 - [Astrolab's upcoming rover will run the first LLMs on the moon](https://www.technologyreview.com/2026/10/20/1147360/astrolab-upcoming-rover-llms-on-the-moon/) (MIT Technology Review, Oct 2026). A plan to run language models on a lunar rover. Not yet a result.
 - [NASA, IBM Launch AI Foundation Model for Lunar Science](https://science.nasa.gov/science-research/artificial-intelligence-lunar-foundation-model/) (NASA Science, Sep 2026). An open lunar model trained on about 2 million orbital image tiles.
+- [Exploring a space-based, scalable AI infrastructure system design](https://research.google/blog/exploring-a-space-based-scalable-ai-infrastructure-system-design/) (Google Research, Nov 2025). Includes proton-beam radiation tests of a TPU. Memory was the most sensitive part.
+- [Nvidia-backed Starcloud trains first AI model in space](https://www.cnbc.com/2025/12/10/nvidia-backed-starcloud-trains-first-ai-model-in-space-orbital-data-centers.html) (CNBC, Dec 2025). A single satellite with one H100 GPU. A test, not a data centre.
 
 ## Update the site
 
